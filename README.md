@@ -1,12 +1,12 @@
 # Summer 2027 Software Engineering Internships
 
-Read from employers' public job boards (Greenhouse, Workday, Lever, Ashby, SmartRecruiters and more) and refreshed every 30 minutes by [swejoblists.com](https://swejoblists.com/?type=internship&utm_source=github&utm_medium=readme&utm_campaign=internships) (free, no account). Last update: 2026-11-28 07:24 UTC.
+Read from employers' public job boards (Greenhouse, Workday, Lever, Ashby, SmartRecruiters and more) and refreshed every 30 minutes by [swejoblists.com](https://swejoblists.com/?type=internship&utm_source=github&utm_medium=readme&utm_campaign=internships) (free, no account). Last update: 2026-11-28 16:45 UTC.
 
 This list shows only the roles labelled H-1B 🟢 Yes or 🟡 Likely. Every open role, whatever its label, is in [ALL_ROLES.md](ALL_ROLES.md).
 
 Looking for new grad roles? See [TheoXiong7/2027-New-Grad-SWE-Jobs](https://github.com/TheoXiong7/2027-New-Grad-SWE-Jobs).
 
-**Showing 946 of 3,192 open roles**: the ones labelled H-1B 🟢 Yes or 🟡 Likely, from **314 companies**, **138** added in the last 7 days. The other 2,246 (🟠 Unlikely, 🔴 No or not labelled yet) are in [ALL_ROLES.md](ALL_ROLES.md). Filters, company pages and match scores: [swejoblists.com/?type=internship](https://swejoblists.com/?type=internship&utm_source=github&utm_medium=readme&utm_campaign=internships).
+**Showing 947 of 3,195 open roles**: the ones labelled H-1B 🟢 Yes or 🟡 Likely, from **315 companies**, **138** added in the last 7 days. The other 2,248 (🟠 Unlikely, 🔴 No or not labelled yet) are in [ALL_ROLES.md](ALL_ROLES.md). Filters, company pages and match scores: [swejoblists.com/?type=internship](https://swejoblists.com/?type=internship&utm_source=github&utm_medium=readme&utm_campaign=internships).
 
 **H-1B column**: 🟢 Yes / 🟡 Likely = how likely the employer sponsors an H-1B visa for the role. A model reads each posting; it is a screen, not a guarantee.
 
@@ -860,6 +860,7 @@ Looking for new grad roles? See [TheoXiong7/2027-New-Grad-SWE-Jobs](https://gith
 | [TransMarket Group](https://swejoblists.com/company/transmarket-group?utm_source=github&utm_medium=readme&utm_campaign=internships) | [Quantitative Trader Intern](https://swejoblists.com/jobs/quantitative-trader-intern-transmarket-group-44571?utm_source=github&utm_medium=readme&utm_campaign=internships) | Chicago, Illinois, United States | 🟡 Likely | Jun 2 |
 | [TransMarket Group](https://swejoblists.com/company/transmarket-group?utm_source=github&utm_medium=readme&utm_campaign=internships) | [DevOps/SRE Intern](https://swejoblists.com/jobs/devops-sre-intern-transmarket-group-44570?utm_source=github&utm_medium=readme&utm_campaign=internships) | Chicago, Illinois, United States | 🟡 Likely | Jun 2 |
 | [Walleye Capital](https://swejoblists.com/company/walleye-capital?utm_source=github&utm_medium=readme&utm_campaign=internships) | [Equity Volatility Quant Researcher Intern (Summer 2027)](https://swejoblists.com/jobs/equity-volatility-quant-researcher-intern-summer-2027-walleye-capital-44660?utm_source=github&utm_medium=readme&utm_campaign=internships) | Miami, FL | 🟡 Likely | Jun 1 |
+| [Eluvio](https://swejoblists.com/company/eluvio?utm_source=github&utm_medium=readme&utm_campaign=internships) | [Last Minute AI-Machine Learning Summer Internship (Gen AI - Multimodal)](https://swejoblists.com/jobs/last-minute-ai-machine-learning-summer-internship-gen-ai-multimodal-eluvio-42362?utm_source=github&utm_medium=readme&utm_campaign=internships) | Berkeley, California, United States | 🟡 Likely | May 9 |
 | [Phonely](https://swejoblists.com/company/phonely?utm_source=github&utm_medium=readme&utm_campaign=internships) | [Software Engineer Intern](https://swejoblists.com/jobs/software-engineer-intern-phonely-43595?utm_source=github&utm_medium=readme&utm_campaign=internships) | San Francisco, California | 🟡 Likely | May 8 |
 | [DoorDash](https://swejoblists.com/company/doordash?utm_source=github&utm_medium=readme&utm_campaign=internships) | [AI Research Fellowship, (Summer and Fall 2026)](https://swejoblists.com/jobs/ai-research-fellowship-summer-and-fall-2026-doordash-43059?utm_source=github&utm_medium=readme&utm_campaign=internships) | San Francisco, CA | 🟡 Likely | Apr 29 |
 | [Spacial AI](https://swejoblists.com/company/spacial-ai?utm_source=github&utm_medium=readme&utm_campaign=internships) | [Software Engineering Intern (Summer 2026)](https://swejoblists.com/jobs/software-engineering-intern-summer-2026-spacial-ai-43905?utm_source=github&utm_medium=readme&utm_campaign=internships) | Palo Alto | 🟡 Likely | Apr 17 |
