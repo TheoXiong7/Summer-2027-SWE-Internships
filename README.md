@@ -1,12 +1,12 @@
 # Summer 2027 Software Engineering Internships
 
-Read from employers' public job boards (Greenhouse, Workday, Lever, Ashby, SmartRecruiters and more) and refreshed every 30 minutes by [swejoblists.com](https://swejoblists.com/?type=internship&utm_source=github&utm_medium=readme&utm_campaign=internships) (free, no account). Last update: 2026-11-28 16:45 UTC.
+Read from employers' public job boards (Greenhouse, Workday, Lever, Ashby, SmartRecruiters and more) and refreshed every 30 minutes by [swejoblists.com](https://swejoblists.com/?type=internship&utm_source=github&utm_medium=readme&utm_campaign=internships) (free, no account). Last update: 2026-11-28 23:31 UTC.
 
 This list shows only the roles labelled H-1B 🟢 Yes or 🟡 Likely. Every open role, whatever its label, is in [ALL_ROLES.md](ALL_ROLES.md).
 
 Looking for new grad roles? See [TheoXiong7/2027-New-Grad-SWE-Jobs](https://github.com/TheoXiong7/2027-New-Grad-SWE-Jobs).
 
-**Showing 947 of 3,195 open roles**: the ones labelled H-1B 🟢 Yes or 🟡 Likely, from **315 companies**, **138** added in the last 7 days. The other 2,248 (🟠 Unlikely, 🔴 No or not labelled yet) are in [ALL_ROLES.md](ALL_ROLES.md). Filters, company pages and match scores: [swejoblists.com/?type=internship](https://swejoblists.com/?type=internship&utm_source=github&utm_medium=readme&utm_campaign=internships).
+**Showing 946 of 3,201 open roles**: the ones labelled H-1B 🟢 Yes or 🟡 Likely, from **315 companies**, **137** added in the last 7 days. The other 2,255 (🟠 Unlikely, 🔴 No or not labelled yet) are in [ALL_ROLES.md](ALL_ROLES.md). Filters, company pages and match scores: [swejoblists.com/?type=internship](https://swejoblists.com/?type=internship&utm_source=github&utm_medium=readme&utm_campaign=internships).
 
 **H-1B column**: 🟢 Yes / 🟡 Likely = how likely the employer sponsors an H-1B visa for the role. A model reads each posting; it is a screen, not a guarantee.
 
@@ -657,7 +657,6 @@ Looking for new grad roles? See [TheoXiong7/2027-New-Grad-SWE-Jobs](https://gith
 | [Valstad](https://swejoblists.com/company/valstad?utm_source=github&utm_medium=readme&utm_campaign=internships) | [Software Engineering Intern, 3D & Manufacturing Applications](https://swejoblists.com/jobs/software-engineering-intern-3d-manufacturing-applications-valstad-44155?utm_source=github&utm_medium=readme&utm_campaign=internships) | Austin | 🟡 Likely | Sep 22 |
 | [Geneva Trading](https://swejoblists.com/company/geneva-trading?utm_source=github&utm_medium=readme&utm_campaign=internships) | [Python Developer Intern](https://swejoblists.com/jobs/python-developer-intern-geneva-trading-35411?utm_source=github&utm_medium=readme&utm_campaign=internships) | Chicago | 🟡 Likely | Sep 22 |
 | [Formlabs](https://swejoblists.com/company/formlabs?utm_source=github&utm_medium=readme&utm_campaign=internships) | [Embedded Software Intern - Summer 2027](https://swejoblists.com/jobs/embedded-software-intern-summer-2027-formlabs-35409?utm_source=github&utm_medium=readme&utm_campaign=internships) | Somerville | 🟡 Likely | Sep 22 |
-| [Formlabs](https://swejoblists.com/company/formlabs?utm_source=github&utm_medium=readme&utm_campaign=internships) | [Desktop Software Intern - Winter/Spring 2027](https://swejoblists.com/jobs/desktop-software-intern-winter-spring-2027-formlabs-35403?utm_source=github&utm_medium=readme&utm_campaign=internships) | Somerville | 🟡 Likely | Sep 22 |
 | [Waymo](https://swejoblists.com/company/waymo?utm_source=github&utm_medium=readme&utm_campaign=internships) | [2027 Summer Intern, PhD, Data Science](https://swejoblists.com/jobs/2027-summer-intern-phd-data-science-waymo-44675?utm_source=github&utm_medium=readme&utm_campaign=internships) | Mountain View, CA, USA; San Francisco, CA, USA | 🟡 Likely | Sep 22 |
 | [Waymo](https://swejoblists.com/company/waymo?utm_source=github&utm_medium=readme&utm_campaign=internships) | [2027 Summer Intern, MS/PhD, Machine Learning Engineer](https://swejoblists.com/jobs/2027-summer-intern-ms-phd-machine-learning-engineer-waymo-44666?utm_source=github&utm_medium=readme&utm_campaign=internships) | San Francisco, CA, USA | 🟡 Likely | Sep 22 |
 | [Figma](https://swejoblists.com/company/figma?utm_source=github&utm_medium=readme&utm_campaign=internships) | [PhD Intern, Data Science (2027)](https://swejoblists.com/jobs/phd-intern-data-science-2027-figma-43208?utm_source=github&utm_medium=readme&utm_campaign=internships) | San Francisco, CA • New York, NY | 🟡 Likely | Sep 21 |
