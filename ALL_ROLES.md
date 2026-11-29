@@ -1,12 +1,12 @@
 # Summer 2027 Software Engineering Internships: All Roles
 
-Read from employers' public job boards (Greenhouse, Workday, Lever, Ashby, SmartRecruiters and more) and refreshed every 30 minutes by [swejoblists.com](https://swejoblists.com/?type=internship&utm_source=github&utm_medium=readme&utm_campaign=internships) (free, no account). Last update: 2026-11-29 06:56 UTC.
+Read from employers' public job boards (Greenhouse, Workday, Lever, Ashby, SmartRecruiters and more) and refreshed every 30 minutes by [swejoblists.com](https://swejoblists.com/?type=internship&utm_source=github&utm_medium=readme&utm_campaign=internships) (free, no account). Last update: 2026-11-29 16:52 UTC.
 
 This file lists every open role, whatever its H-1B label. The [README](README.md) shows only the roles labelled H-1B 🟢 Yes or 🟡 Likely.
 
 Looking for new grad roles? See [TheoXiong7/2027-New-Grad-SWE-Jobs](https://github.com/TheoXiong7/2027-New-Grad-SWE-Jobs).
 
-**3,143 open roles** from **933 companies**, **361** added in the last 7 days. Filters, company pages and match scores: [swejoblists.com/?type=internship](https://swejoblists.com/?type=internship&utm_source=github&utm_medium=readme&utm_campaign=internships).
+**3,140 open roles** from **933 companies**, **360** added in the last 7 days. Filters, company pages and match scores: [swejoblists.com/?type=internship](https://swejoblists.com/?type=internship&utm_source=github&utm_medium=readme&utm_campaign=internships).
 
 **H-1B column**: 🟢 Yes / 🟡 Likely / 🟠 Unlikely / 🔴 No = how likely the employer sponsors an H-1B visa for the role; — = not labelled yet. A model reads each posting; it is a screen, not a guarantee.
 
@@ -1013,7 +1013,7 @@ Looking for new grad roles? See [TheoXiong7/2027-New-Grad-SWE-Jobs](https://gith
 | [Ryan](https://swejoblists.com/company/ryan?utm_source=github&utm_medium=readme&utm_campaign=internships) | [Application Development Intern - Application Development](https://swejoblists.com/jobs/application-development-intern-application-development-ryan-49214?utm_source=github&utm_medium=readme&utm_campaign=internships) | Burlington | 🟡 Likely | Nov 9 |
 | [Biodesix](https://swejoblists.com/company/biodesix?utm_source=github&utm_medium=readme&utm_campaign=internships) | [AI Research & Development Intern](https://swejoblists.com/jobs/ai-research-development-intern-biodesix-49213?utm_source=github&utm_medium=readme&utm_campaign=internships) | Louisville | 🟠 Unlikely | Nov 9 |
 
-Showing the first 1,000 of 3,143 roles: this file holds at most 1,000 rows (about 400 KB) so GitHub shows it in full. See all 3,143 open roles on [swejoblists.com/?type=internship](https://swejoblists.com/?type=internship&utm_source=github&utm_medium=readme&utm_campaign=internships).
+Showing the first 1,000 of 3,140 roles: this file holds at most 1,000 rows (about 400 KB) so GitHub shows it in full. See all 3,140 open roles on [swejoblists.com/?type=internship](https://swejoblists.com/?type=internship&utm_source=github&utm_medium=readme&utm_campaign=internships).
 
 ---
 
