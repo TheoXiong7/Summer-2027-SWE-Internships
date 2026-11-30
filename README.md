@@ -1,17 +1,19 @@
 # Summer 2027 Software Engineering Internships
 
-Read from employers' public job boards (Greenhouse, Workday, Lever, Ashby, SmartRecruiters and more) and refreshed every 30 minutes by [swejoblists.com](https://swejoblists.com/?type=internship&utm_source=github&utm_medium=readme&utm_campaign=internships) (free, no account). Last update: 2026-11-30 07:42 UTC.
+Read from employers' public job boards (Greenhouse, Workday, Lever, Ashby, SmartRecruiters and more) and refreshed every 30 minutes by [swejoblists.com](https://swejoblists.com/?type=internship&utm_source=github&utm_medium=readme&utm_campaign=internships) (free, no account). Last update: 2026-11-30 21:06 UTC.
 
 This list shows only the roles labelled H-1B 🟢 Yes or 🟡 Likely. Every open role, whatever its label, is in [ALL_ROLES.md](ALL_ROLES.md).
 
 Looking for new grad roles? See [TheoXiong7/2027-New-Grad-SWE-Jobs](https://github.com/TheoXiong7/2027-New-Grad-SWE-Jobs).
 
-**Showing 926 of 3,132 open roles**: the ones labelled H-1B 🟢 Yes or 🟡 Likely, from **315 companies**, **121** added in the last 7 days. The other 2,206 (🟠 Unlikely, 🔴 No or not labelled yet) are in [ALL_ROLES.md](ALL_ROLES.md). Filters, company pages and match scores: [swejoblists.com/?type=internship](https://swejoblists.com/?type=internship&utm_source=github&utm_medium=readme&utm_campaign=internships).
+**Showing 928 of 3,164 open roles**: the ones labelled H-1B 🟢 Yes or 🟡 Likely, from **315 companies**, **112** added in the last 7 days. The other 2,236 (🟠 Unlikely, 🔴 No or not labelled yet) are in [ALL_ROLES.md](ALL_ROLES.md). Filters, company pages and match scores: [swejoblists.com/?type=internship](https://swejoblists.com/?type=internship&utm_source=github&utm_medium=readme&utm_campaign=internships).
 
 **H-1B column**: 🟢 Yes / 🟡 Likely = how likely the employer sponsors an H-1B visa for the role. A model reads each posting; it is a screen, not a guarantee.
 
 | Company | Role | Location | H-1B | Posted |
 |---|---|---|:---:|---|
+| [Waymo](https://swejoblists.com/company/waymo?utm_source=github&utm_medium=readme&utm_campaign=internships) | [2027 Summer Intern, PhD, Research, Multimodal LLM](https://swejoblists.com/jobs/2027-summer-intern-phd-research-multimodal-llm-waymo-51625?utm_source=github&utm_medium=readme&utm_campaign=internships) | Mountain View, CA, USA | 🟡 Likely | 0d |
+| [Toyota Research Institute](https://swejoblists.com/company/toyota-research-institute?utm_source=github&utm_medium=readme&utm_campaign=internships) | [Robotics Intern, Mobile Manipulation](https://swejoblists.com/jobs/robotics-intern-mobile-manipulation-toyota-research-institute-51624?utm_source=github&utm_medium=readme&utm_campaign=internships) | Los Altos, CA | 🟡 Likely | 0d |
 | [Atoms](https://swejoblists.com/company/atoms?utm_source=github&utm_medium=readme&utm_campaign=internships) | [Software Engineer Intern](https://swejoblists.com/jobs/software-engineer-intern-atoms-51439?utm_source=github&utm_medium=readme&utm_campaign=internships) | 5 locationsSeattle | 🟡 Likely | 3d |
 | [IXL Learning](https://swejoblists.com/company/ixl-learning?utm_source=github&utm_medium=readme&utm_campaign=internships) | [Software Engineer - Intern](https://swejoblists.com/jobs/software-engineer-intern-ixl-learning-51363?utm_source=github&utm_medium=readme&utm_campaign=internships) | San Mateo | 🟡 Likely | 4d |
 | [Atoms](https://swejoblists.com/company/atoms?utm_source=github&utm_medium=readme&utm_campaign=internships) | [Software Engineering Intern - 2027 Summer Term](https://swejoblists.com/jobs/software-engineering-intern-2027-summer-term-atoms-51357?utm_source=github&utm_medium=readme&utm_campaign=internships) | San Francisco, CA | 🟡 Likely | 4d |
