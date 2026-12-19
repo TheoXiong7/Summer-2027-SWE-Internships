@@ -1,12 +1,12 @@
 # Summer 2027 Software Engineering Internships: All Roles
 
-Read from employers' public job boards (Greenhouse, Workday, Lever, Ashby, SmartRecruiters and more) and refreshed every 30 minutes by [swejoblists.com](https://swejoblists.com/?type=internship&utm_source=github&utm_medium=readme&utm_campaign=internships) (free, no account). Last update: 2026-12-19 04:48 UTC.
+Read from employers' public job boards (Greenhouse, Workday, Lever, Ashby, SmartRecruiters and more) and refreshed every 30 minutes by [swejoblists.com](https://swejoblists.com/?type=internship&utm_source=github&utm_medium=readme&utm_campaign=internships) (free, no account). Last update: 2026-12-19 11:47 UTC.
 
 This file lists every open role, whatever its H-1B label. The [README](README.md) shows only the roles labelled H-1B 🟢 Yes or 🟡 Likely.
 
 Looking for new grad roles? See [TheoXiong7/2027-New-Grad-SWE-Jobs](https://github.com/TheoXiong7/2027-New-Grad-SWE-Jobs).
 
-**3,083 open roles** from **891 companies**, **421** added in the last 7 days. Filters, company pages and match scores: [swejoblists.com/?type=internship](https://swejoblists.com/?type=internship&utm_source=github&utm_medium=readme&utm_campaign=internships).
+**3,059 open roles** from **884 companies**, **416** added in the last 7 days. Filters, company pages and match scores: [swejoblists.com/?type=internship](https://swejoblists.com/?type=internship&utm_source=github&utm_medium=readme&utm_campaign=internships).
 
 **H-1B column**: 🟢 Yes / 🟡 Likely / 🟠 Unlikely / 🔴 No = how likely the employer sponsors an H-1B visa for the role; — = not labelled yet. A model reads each posting; it is a screen, not a guarantee.
 
@@ -1015,7 +1015,7 @@ Looking for new grad roles? See [TheoXiong7/2027-New-Grad-SWE-Jobs](https://gith
 | [SpaceX](https://swejoblists.com/company/spacex?utm_source=github&utm_medium=readme&utm_campaign=internships) | [AI Tutor, Materials Science - Temporary](https://swejoblists.com/jobs/ai-tutor-materials-science-temporary-spacex-51980?utm_source=github&utm_medium=readme&utm_campaign=internships) | India | 🔴 No | Dec 2 |
 | [SpaceX](https://swejoblists.com/company/spacex?utm_source=github&utm_medium=readme&utm_campaign=internships) | [AI Tutor, Materials Science - Temporary](https://swejoblists.com/jobs/ai-tutor-materials-science-temporary-spacex-51979?utm_source=github&utm_medium=readme&utm_campaign=internships) | Australia | 🔴 No | Dec 2 |
 
-Showing the first 1,000 of 3,083 roles: this file holds at most 1,000 rows (about 400 KB) so GitHub shows it in full. See all 3,083 open roles on [swejoblists.com/?type=internship](https://swejoblists.com/?type=internship&utm_source=github&utm_medium=readme&utm_campaign=internships).
+Showing the first 1,000 of 3,059 roles: this file holds at most 1,000 rows (about 400 KB) so GitHub shows it in full. See all 3,059 open roles on [swejoblists.com/?type=internship](https://swejoblists.com/?type=internship&utm_source=github&utm_medium=readme&utm_campaign=internships).
 
 ---
 
