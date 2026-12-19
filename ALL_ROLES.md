@@ -1,12 +1,12 @@
 # Summer 2027 Software Engineering Internships: All Roles
 
-Read from employers' public job boards (Greenhouse, Workday, Lever, Ashby, SmartRecruiters and more) and refreshed every 30 minutes by [swejoblists.com](https://swejoblists.com/?type=internship&utm_source=github&utm_medium=readme&utm_campaign=internships) (free, no account). Last update: 2026-12-19 11:47 UTC.
+Read from employers' public job boards (Greenhouse, Workday, Lever, Ashby, SmartRecruiters and more) and refreshed every 30 minutes by [swejoblists.com](https://swejoblists.com/?type=internship&utm_source=github&utm_medium=readme&utm_campaign=internships) (free, no account). Last update: 2026-12-19 16:51 UTC.
 
 This file lists every open role, whatever its H-1B label. The [README](README.md) shows only the roles labelled H-1B 🟢 Yes or 🟡 Likely.
 
 Looking for new grad roles? See [TheoXiong7/2027-New-Grad-SWE-Jobs](https://github.com/TheoXiong7/2027-New-Grad-SWE-Jobs).
 
-**3,059 open roles** from **884 companies**, **416** added in the last 7 days. Filters, company pages and match scores: [swejoblists.com/?type=internship](https://swejoblists.com/?type=internship&utm_source=github&utm_medium=readme&utm_campaign=internships).
+**3,052 open roles** from **881 companies**, **418** added in the last 7 days. Filters, company pages and match scores: [swejoblists.com/?type=internship](https://swejoblists.com/?type=internship&utm_source=github&utm_medium=readme&utm_campaign=internships).
 
 **H-1B column**: 🟢 Yes / 🟡 Likely / 🟠 Unlikely / 🔴 No = how likely the employer sponsors an H-1B visa for the role; — = not labelled yet. A model reads each posting; it is a screen, not a guarantee.
 
@@ -14,6 +14,9 @@ Looking for new grad roles? See [TheoXiong7/2027-New-Grad-SWE-Jobs](https://gith
 
 | Company | Role | Location | H-1B | Posted |
 |---|---|---|:---:|---|
+| [Exowatt](https://swejoblists.com/company/exowatt?utm_source=github&utm_medium=readme&utm_campaign=internships) | [Physical Systems & AI Spring Intern (Austin)](https://swejoblists.com/jobs/physical-systems-ai-spring-intern-austin-exowatt-53983?utm_source=github&utm_medium=readme&utm_campaign=internships) | Austin, TX | 🟠 Unlikely | 0d |
+| [Invesco](https://swejoblists.com/company/invesco?utm_source=github&utm_medium=readme&utm_campaign=internships) | [Early Career Intern - Engineering](https://swejoblists.com/jobs/early-career-intern-engineering-invesco-53985?utm_source=github&utm_medium=readme&utm_campaign=internships) | Atlanta | 🔴 No | 1d |
+| [Invesco](https://swejoblists.com/company/invesco?utm_source=github&utm_medium=readme&utm_campaign=internships) | [Early Career Engineering Intern](https://swejoblists.com/jobs/early-career-engineering-intern-invesco-53984?utm_source=github&utm_medium=readme&utm_campaign=internships) | Atlanta | 🔴 No | 1d |
 | [Rubrik](https://swejoblists.com/company/rubrik?utm_source=github&utm_medium=readme&utm_campaign=internships) | [Software Engineer Intern - Summer 2027](https://swejoblists.com/jobs/software-engineer-intern-summer-2027-rubrik-53977?utm_source=github&utm_medium=readme&utm_campaign=internships) | Palo Alto | 🟡 Likely | 0d |
 | [Forward Networks](https://swejoblists.com/company/forward-networks?utm_source=github&utm_medium=readme&utm_campaign=internships) | [UI Engineer Intern](https://swejoblists.com/jobs/ui-engineer-intern-forward-networks-53976?utm_source=github&utm_medium=readme&utm_campaign=internships) | Santa Clara | 🟡 Likely | 0d |
 | [Cisco](https://swejoblists.com/company/cisco?utm_source=github&utm_medium=readme&utm_campaign=internships) | [Software Engineer Full Stack / Backend 1 Intern](https://swejoblists.com/jobs/software-engineer-full-stack-backend-1-intern-cisco-53971?utm_source=github&utm_medium=readme&utm_campaign=internships) | San Jose | 🟡 Likely | 0d |
@@ -1011,11 +1014,8 @@ Looking for new grad roles? See [TheoXiong7/2027-New-Grad-SWE-Jobs](https://gith
 | [SpaceX](https://swejoblists.com/company/spacex?utm_source=github&utm_medium=readme&utm_campaign=internships) | [AI Tutor, Math - Temporary](https://swejoblists.com/jobs/ai-tutor-math-temporary-spacex-51984?utm_source=github&utm_medium=readme&utm_campaign=internships) | Australia | 🔴 No | Dec 2 |
 | [SpaceX](https://swejoblists.com/company/spacex?utm_source=github&utm_medium=readme&utm_campaign=internships) | [AI Tutor, Materials Science - Temporary](https://swejoblists.com/jobs/ai-tutor-materials-science-temporary-spacex-51983?utm_source=github&utm_medium=readme&utm_campaign=internships) | Ireland | 🔴 No | Dec 2 |
 | [SpaceX](https://swejoblists.com/company/spacex?utm_source=github&utm_medium=readme&utm_campaign=internships) | [AI Tutor, Materials Science - Temporary](https://swejoblists.com/jobs/ai-tutor-materials-science-temporary-spacex-51982?utm_source=github&utm_medium=readme&utm_campaign=internships) | London, England | 🔴 No | Dec 2 |
-| [SpaceX](https://swejoblists.com/company/spacex?utm_source=github&utm_medium=readme&utm_campaign=internships) | [AI Tutor, Materials Science - Temporary](https://swejoblists.com/jobs/ai-tutor-materials-science-temporary-spacex-51981?utm_source=github&utm_medium=readme&utm_campaign=internships) | Canada | 🔴 No | Dec 2 |
-| [SpaceX](https://swejoblists.com/company/spacex?utm_source=github&utm_medium=readme&utm_campaign=internships) | [AI Tutor, Materials Science - Temporary](https://swejoblists.com/jobs/ai-tutor-materials-science-temporary-spacex-51980?utm_source=github&utm_medium=readme&utm_campaign=internships) | India | 🔴 No | Dec 2 |
-| [SpaceX](https://swejoblists.com/company/spacex?utm_source=github&utm_medium=readme&utm_campaign=internships) | [AI Tutor, Materials Science - Temporary](https://swejoblists.com/jobs/ai-tutor-materials-science-temporary-spacex-51979?utm_source=github&utm_medium=readme&utm_campaign=internships) | Australia | 🔴 No | Dec 2 |
 
-Showing the first 1,000 of 3,059 roles: this file holds at most 1,000 rows (about 400 KB) so GitHub shows it in full. See all 3,059 open roles on [swejoblists.com/?type=internship](https://swejoblists.com/?type=internship&utm_source=github&utm_medium=readme&utm_campaign=internships).
+Showing the first 1,000 of 3,052 roles: this file holds at most 1,000 rows (about 400 KB) so GitHub shows it in full. See all 3,052 open roles on [swejoblists.com/?type=internship](https://swejoblists.com/?type=internship&utm_source=github&utm_medium=readme&utm_campaign=internships).
 
 ---
 
