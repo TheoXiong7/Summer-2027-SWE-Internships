@@ -1,12 +1,12 @@
 # Summer 2027 Software Engineering Internships: All Roles
 
-Read from employers' public job boards (Greenhouse, Workday, Lever, Ashby, SmartRecruiters and more) and refreshed every 30 minutes by [swejoblists.com](https://swejoblists.com/?type=internship&utm_source=github&utm_medium=readme&utm_campaign=internships) (free, no account). Last update: 2026-12-20 19:54 UTC.
+Read from employers' public job boards (Greenhouse, Workday, Lever, Ashby, SmartRecruiters and more) and refreshed every 30 minutes by [swejoblists.com](https://swejoblists.com/?type=internship&utm_source=github&utm_medium=readme&utm_campaign=internships) (free, no account). Last update: 2026-12-20 23:18 UTC.
 
 This file lists every open role, whatever its H-1B label. The [README](README.md) shows only the roles labelled H-1B 🟢 Yes or 🟡 Likely.
 
 Looking for new grad roles? See [TheoXiong7/2027-New-Grad-SWE-Jobs](https://github.com/TheoXiong7/2027-New-Grad-SWE-Jobs).
 
-**2,998 open roles** from **875 companies**, **417** added in the last 7 days. Filters, company pages and match scores: [swejoblists.com/?type=internship](https://swejoblists.com/?type=internship&utm_source=github&utm_medium=readme&utm_campaign=internships).
+**2,991 open roles** from **874 companies**, **418** added in the last 7 days. Filters, company pages and match scores: [swejoblists.com/?type=internship](https://swejoblists.com/?type=internship&utm_source=github&utm_medium=readme&utm_campaign=internships).
 
 **H-1B column**: 🟢 Yes / 🟡 Likely / 🟠 Unlikely / 🔴 No = how likely the employer sponsors an H-1B visa for the role; — = not labelled yet. A model reads each posting; it is a screen, not a guarantee.
 
@@ -14,6 +14,7 @@ Looking for new grad roles? See [TheoXiong7/2027-New-Grad-SWE-Jobs](https://gith
 
 | Company | Role | Location | H-1B | Posted |
 |---|---|---|:---:|---|
+| [AbbVie](https://swejoblists.com/company/abbvie?utm_source=github&utm_medium=readme&utm_campaign=internships) | [2027 Business Technology Solutions Intern - Data & Software Engineering (Undergraduate)](https://swejoblists.com/jobs/2027-business-technology-solutions-intern-data-software-engineering-abbvie-54045?utm_source=github&utm_medium=readme&utm_campaign=internships) | North Chicago, IL, United States | 🟡 Likely | 0d |
 | [SetPoint Medical](https://swejoblists.com/company/setpoint-medical?utm_source=github&utm_medium=readme&utm_campaign=internships) | [Software/​Firmware Engineering Internship/Co-Op](https://swejoblists.com/jobs/software-firmware-engineering-internship-co-op-setpoint-medical-54042?utm_source=github&utm_medium=readme&utm_campaign=internships) | Valencia | 🟠 Unlikely | 0d |
 | [Moloco](https://swejoblists.com/company/moloco?utm_source=github&utm_medium=readme&utm_campaign=internships) | [Machine Learning Engineer Intern (3-month Internship)](https://swejoblists.com/jobs/machine-learning-engineer-intern-3-month-internship-moloco-54041?utm_source=github&utm_medium=readme&utm_campaign=internships) | Seoul, Korea | 🟠 Unlikely | 0d |
 | [Clera](https://swejoblists.com/company/clera?utm_source=github&utm_medium=readme&utm_campaign=internships) | [Product Engineer Intern, Mobile](https://swejoblists.com/jobs/product-engineer-intern-mobile-clera-54040?utm_source=github&utm_medium=readme&utm_campaign=internships) | United States | 🟠 Unlikely | 1d |
@@ -1013,9 +1014,8 @@ Looking for new grad roles? See [TheoXiong7/2027-New-Grad-SWE-Jobs](https://gith
 | [SpaceX](https://swejoblists.com/company/spacex?utm_source=github&utm_medium=readme&utm_campaign=internships) | [AI Tutor, Writing - Temporary](https://swejoblists.com/jobs/ai-tutor-writing-temporary-spacex-52002?utm_source=github&utm_medium=readme&utm_campaign=internships) | Australia | 🔴 No | Dec 2 |
 | [SpaceX](https://swejoblists.com/company/spacex?utm_source=github&utm_medium=readme&utm_campaign=internships) | [AI Tutor, Writing - Temporary](https://swejoblists.com/jobs/ai-tutor-writing-temporary-spacex-52001?utm_source=github&utm_medium=readme&utm_campaign=internships) | Ireland | 🔴 No | Dec 2 |
 | [SpaceX](https://swejoblists.com/company/spacex?utm_source=github&utm_medium=readme&utm_campaign=internships) | [AI Tutor, Writing - Temporary](https://swejoblists.com/jobs/ai-tutor-writing-temporary-spacex-52000?utm_source=github&utm_medium=readme&utm_campaign=internships) | Canada | 🔴 No | Dec 2 |
-| [SpaceX](https://swejoblists.com/company/spacex?utm_source=github&utm_medium=readme&utm_campaign=internships) | [AI Tutor, Writing - Temporary](https://swejoblists.com/jobs/ai-tutor-writing-temporary-spacex-51999?utm_source=github&utm_medium=readme&utm_campaign=internships) | London, England | 🔴 No | Dec 2 |
 
-Showing the first 1,000 of 2,998 roles: this file holds at most 1,000 rows (about 400 KB) so GitHub shows it in full. See all 2,998 open roles on [swejoblists.com/?type=internship](https://swejoblists.com/?type=internship&utm_source=github&utm_medium=readme&utm_campaign=internships).
+Showing the first 1,000 of 2,991 roles: this file holds at most 1,000 rows (about 400 KB) so GitHub shows it in full. See all 2,991 open roles on [swejoblists.com/?type=internship](https://swejoblists.com/?type=internship&utm_source=github&utm_medium=readme&utm_campaign=internships).
 
 ---
 
