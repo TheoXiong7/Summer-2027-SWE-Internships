@@ -1,12 +1,12 @@
 # Summer 2027 Software Engineering Internships
 
-Read from employers' public job boards (Greenhouse, Workday, Lever, Ashby, SmartRecruiters and more) and refreshed every 30 minutes by [swejoblists.com](https://swejoblists.com/?type=internship&utm_source=github&utm_medium=readme&utm_campaign=internships) (free, no account). Last update: 2026-12-20 00:39 UTC.
+Read from employers' public job boards (Greenhouse, Workday, Lever, Ashby, SmartRecruiters and more) and refreshed every 30 minutes by [swejoblists.com](https://swejoblists.com/?type=internship&utm_source=github&utm_medium=readme&utm_campaign=internships) (free, no account). Last update: 2026-12-20 07:51 UTC.
 
 This list shows only the roles labelled H-1B 🟢 Yes or 🟡 Likely. Every open role, whatever its label, is in [ALL_ROLES.md](ALL_ROLES.md).
 
 Looking for new grad roles? See [TheoXiong7/2027-New-Grad-SWE-Jobs](https://github.com/TheoXiong7/2027-New-Grad-SWE-Jobs).
 
-**Showing 838 of 3,014 open roles**: the ones labelled H-1B 🟢 Yes or 🟡 Likely, from **295 companies**, **90** added in the last 7 days. The other 2,176 (🟠 Unlikely, 🔴 No or not labelled yet) are in [ALL_ROLES.md](ALL_ROLES.md). Filters, company pages and match scores: [swejoblists.com/?type=internship](https://swejoblists.com/?type=internship&utm_source=github&utm_medium=readme&utm_campaign=internships).
+**Showing 837 of 3,012 open roles**: the ones labelled H-1B 🟢 Yes or 🟡 Likely, from **295 companies**, **86** added in the last 7 days. The other 2,175 (🟠 Unlikely, 🔴 No or not labelled yet) are in [ALL_ROLES.md](ALL_ROLES.md). Filters, company pages and match scores: [swejoblists.com/?type=internship](https://swejoblists.com/?type=internship&utm_source=github&utm_medium=readme&utm_campaign=internships).
 
 **H-1B column**: 🟢 Yes / 🟡 Likely = how likely the employer sponsors an H-1B visa for the role. A model reads each posting; it is a screen, not a guarantee.
 
@@ -366,7 +366,6 @@ Looking for new grad roles? See [TheoXiong7/2027-New-Grad-SWE-Jobs](https://gith
 | [Rivian](https://swejoblists.com/company/rivian?utm_source=github&utm_medium=readme&utm_campaign=internships) | [Software Engineer Intern - AI Platform, Autonomy](https://swejoblists.com/jobs/software-engineer-intern-ai-platform-autonomy-rivian-53672?utm_source=github&utm_medium=readme&utm_campaign=internships) | Palo Alto | 🟡 Likely | Nov 21 |
 | [Garmin](https://swejoblists.com/company/garmin?utm_source=github&utm_medium=readme&utm_campaign=internships) | [Software Engineering Intern - Web/Mobile](https://swejoblists.com/jobs/software-engineering-intern-web-mobile-garmin-50905?utm_source=github&utm_medium=readme&utm_campaign=internships) | Yarmouth | 🟡 Likely | Nov 21 |
 | [Zoox](https://swejoblists.com/company/zoox?utm_source=github&utm_medium=readme&utm_campaign=internships) | [Supply Chain AI Intern \[Summer 2027\]](https://swejoblists.com/jobs/supply-chain-ai-intern-summer-2027-zoox-51292?utm_source=github&utm_medium=readme&utm_campaign=internships) | Foster City, CA | 🟡 Likely | Nov 20 |
-| [Lucid Motors](https://swejoblists.com/company/lucid-motors?utm_source=github&utm_medium=readme&utm_campaign=internships) | [ADAS Platform Tools Intern 🎓](https://swejoblists.com/jobs/adas-platform-tools-intern-lucid-motors-50836?utm_source=github&utm_medium=readme&utm_campaign=internships) | Newark | 🟢 Yes | Nov 21 |
 | [Lucid Motors](https://swejoblists.com/company/lucid-motors?utm_source=github&utm_medium=readme&utm_campaign=internships) | [Intern, ADAS Platform Tools, Summer 2027](https://swejoblists.com/jobs/intern-adas-platform-tools-summer-2027-lucid-motors-50835?utm_source=github&utm_medium=readme&utm_campaign=internships) | Newark, CA | 🟢 Yes | Nov 21 |
 | [Lucid Motors](https://swejoblists.com/company/lucid-motors?utm_source=github&utm_medium=readme&utm_campaign=internships) | [Power Electronics Control Engineer Intern, Summer 2027](https://swejoblists.com/jobs/power-electronics-control-engineer-intern-summer-2027-lucid-motors-50807?utm_source=github&utm_medium=readme&utm_campaign=internships) | Newark, CA | 🟢 Yes | Nov 20 |
 | [Lucid Motors](https://swejoblists.com/company/lucid-motors?utm_source=github&utm_medium=readme&utm_campaign=internships) | [Intern, Vehicle Motion Controls Engineer, Summer 2027](https://swejoblists.com/jobs/intern-vehicle-motion-controls-engineer-summer-2027-lucid-motors-50806?utm_source=github&utm_medium=readme&utm_campaign=internships) | Newark, CA | 🟢 Yes | Nov 20 |
