@@ -1,12 +1,12 @@
 # Summer 2027 Software Engineering Internships: All Roles
 
-Read from employers' public job boards (Greenhouse, Workday, Lever, Ashby, SmartRecruiters and more) and refreshed every 30 minutes by [swejoblists.com](https://swejoblists.com/?type=internship&utm_source=github&utm_medium=readme&utm_campaign=internships) (free, no account). Last update: 2026-12-21 05:03 UTC.
+Read from employers' public job boards (Greenhouse, Workday, Lever, Ashby, SmartRecruiters and more) and refreshed every 30 minutes by [swejoblists.com](https://swejoblists.com/?type=internship&utm_source=github&utm_medium=readme&utm_campaign=internships) (free, no account). Last update: 2026-12-21 14:49 UTC.
 
 This file lists every open role, whatever its H-1B label. The [README](README.md) shows only the roles labelled H-1B 🟢 Yes or 🟡 Likely.
 
 Looking for new grad roles? See [TheoXiong7/2027-New-Grad-SWE-Jobs](https://github.com/TheoXiong7/2027-New-Grad-SWE-Jobs).
 
-**2,988 open roles** from **872 companies**, **417** added in the last 7 days. Filters, company pages and match scores: [swejoblists.com/?type=internship](https://swejoblists.com/?type=internship&utm_source=github&utm_medium=readme&utm_campaign=internships).
+**2,986 open roles** from **872 companies**, **407** added in the last 7 days. Filters, company pages and match scores: [swejoblists.com/?type=internship](https://swejoblists.com/?type=internship&utm_source=github&utm_medium=readme&utm_campaign=internships).
 
 **H-1B column**: 🟢 Yes / 🟡 Likely / 🟠 Unlikely / 🔴 No = how likely the employer sponsors an H-1B visa for the role; — = not labelled yet. A model reads each posting; it is a screen, not a guarantee.
 
@@ -14,6 +14,10 @@ Looking for new grad roles? See [TheoXiong7/2027-New-Grad-SWE-Jobs](https://gith
 
 | Company | Role | Location | H-1B | Posted |
 |---|---|---|:---:|---|
+| [SPAICE Technology](https://swejoblists.com/company/spaice-technology?utm_source=github&utm_medium=readme&utm_campaign=internships) | [Computer Vision Intern (Summer 2027)](https://swejoblists.com/jobs/computer-vision-intern-summer-2027-spaice-technology-54070?utm_source=github&utm_medium=readme&utm_campaign=internships) | London | 🟠 Unlikely | 0d |
+| [Vusion](https://swejoblists.com/company/vusion?utm_source=github&utm_medium=readme&utm_campaign=internships) | [Solution Engineer (Intern)](https://swejoblists.com/jobs/solution-engineer-intern-vusion-54066?utm_source=github&utm_medium=readme&utm_campaign=internships) | Alcobendas, MD, Spain | 🟠 Unlikely | 0d |
+| [Bosch](https://swejoblists.com/company/bosch?utm_source=github&utm_medium=readme&utm_campaign=internships) | [Paid Internship in AI Application Team (f/m)](https://swejoblists.com/jobs/paid-internship-in-ai-application-team-f-m-bosch-54054?utm_source=github&utm_medium=readme&utm_campaign=internships) | Warszawa, Województwo mazowieckie, Poland | 🟠 Unlikely | 0d |
+| [Red Bull](https://swejoblists.com/company/red-bull?utm_source=github&utm_medium=readme&utm_campaign=internships) | [Internship AI Product Engineering](https://swejoblists.com/jobs/internship-ai-product-engineering-red-bull-54051?utm_source=github&utm_medium=readme&utm_campaign=internships) | Elsbethen, Salzburg, Austria | 🟠 Unlikely | 0d |
 | [Bosch](https://swejoblists.com/company/bosch?utm_source=github&utm_medium=readme&utm_campaign=internships) | [\[Bosch R&D – Internship\] Product Development Engineering Intern](https://swejoblists.com/jobs/bosch-r-d-internship-product-development-engineering-intern-bosch-54049?utm_source=github&utm_medium=readme&utm_campaign=internships) | Ho Chi Minh City, , Vietnam | 🟠 Unlikely | 0d |
 | [Bosch](https://swejoblists.com/company/bosch?utm_source=github&utm_medium=readme&utm_campaign=internships) | [\[Bosch HcP - Internship\] AI Deployment & Quality Digitalization Intern](https://swejoblists.com/jobs/bosch-hcp-internship-ai-deployment-quality-digitalization-intern-bosch-54047?utm_source=github&utm_medium=readme&utm_campaign=internships) | An Phuoc Commune, Dong Nai, Vietnam | 🟠 Unlikely | 0d |
 | [AbbVie](https://swejoblists.com/company/abbvie?utm_source=github&utm_medium=readme&utm_campaign=internships) | [2027 Business Technology Solutions Intern - Data & Software Engineering (Undergraduate)](https://swejoblists.com/jobs/2027-business-technology-solutions-intern-data-software-engineering-abbvie-54045?utm_source=github&utm_medium=readme&utm_campaign=internships) | North Chicago, IL, United States | 🟡 Likely | 1d |
@@ -1010,12 +1014,8 @@ Looking for new grad roles? See [TheoXiong7/2027-New-Grad-SWE-Jobs](https://gith
 | [Mayo Clinic](https://swejoblists.com/company/mayo-clinic?utm_source=github&utm_medium=readme&utm_campaign=internships) | [Intern- Computational Pathology and AI](https://swejoblists.com/jobs/intern-computational-pathology-and-ai-mayo-clinic-52080?utm_source=github&utm_medium=readme&utm_campaign=internships) | Rochester, MN, United States | 🔴 No | Dec 2 |
 | [General Dynamics Mission Systems](https://swejoblists.com/company/general-dynamics-mission-systems?utm_source=github&utm_medium=readme&utm_campaign=internships) | [Network Developer Intern](https://swejoblists.com/jobs/network-developer-intern-general-dynamics-mission-systems-52043?utm_source=github&utm_medium=readme&utm_campaign=internships) | Scottsdale | 🔴 No | Dec 2 |
 | [General Dynamics Mission Systems](https://swejoblists.com/company/general-dynamics-mission-systems?utm_source=github&utm_medium=readme&utm_campaign=internships) | [Enterprise Software Asset Management Data Quality - Intern](https://swejoblists.com/jobs/enterprise-software-asset-management-data-quality-intern-general-dynamics-mission-systems-52042?utm_source=github&utm_medium=readme&utm_campaign=internships) | Scottsdale | 🔴 No | Dec 2 |
-| [First Premier Bank](https://swejoblists.com/company/first-premier-bank?utm_source=github&utm_medium=readme&utm_campaign=internships) | [PREMIER Software Development Internship](https://swejoblists.com/jobs/premier-software-development-internship-first-premier-bank-52041?utm_source=github&utm_medium=readme&utm_campaign=internships) | Sioux Falls | 🟡 Likely | Dec 2 |
-| [First Premier Bank](https://swejoblists.com/company/first-premier-bank?utm_source=github&utm_medium=readme&utm_campaign=internships) | [PREMIER Software Development Internship](https://swejoblists.com/jobs/premier-software-development-internship-first-premier-bank-52040?utm_source=github&utm_medium=readme&utm_campaign=internships) | Sioux Falls | 🟡 Likely | Dec 2 |
-| [SpaceX](https://swejoblists.com/company/spacex?utm_source=github&utm_medium=readme&utm_campaign=internships) | [Field Engineer, Partners - EMEA](https://swejoblists.com/jobs/field-engineer-partners-emea-spacex-52012?utm_source=github&utm_medium=readme&utm_campaign=internships) | London, England | 🟠 Unlikely | Dec 2 |
-| [SpaceX](https://swejoblists.com/company/spacex?utm_source=github&utm_medium=readme&utm_campaign=internships) | [AI Tutor, Writing - Temporary](https://swejoblists.com/jobs/ai-tutor-writing-temporary-spacex-52002?utm_source=github&utm_medium=readme&utm_campaign=internships) | Australia | 🔴 No | Dec 2 |
 
-Showing the first 1,000 of 2,988 roles: this file holds at most 1,000 rows (about 400 KB) so GitHub shows it in full. See all 2,988 open roles on [swejoblists.com/?type=internship](https://swejoblists.com/?type=internship&utm_source=github&utm_medium=readme&utm_campaign=internships).
+Showing the first 1,000 of 2,986 roles: this file holds at most 1,000 rows (about 400 KB) so GitHub shows it in full. See all 2,986 open roles on [swejoblists.com/?type=internship](https://swejoblists.com/?type=internship&utm_source=github&utm_medium=readme&utm_campaign=internships).
 
 ---
 
