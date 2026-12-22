@@ -1,12 +1,12 @@
 # Summer 2027 Software Engineering Internships: All Roles
 
-Read from employers' public job boards (Greenhouse, Workday, Lever, Ashby, SmartRecruiters and more) and refreshed every 30 minutes by [swejoblists.com](https://swejoblists.com/?type=internship&utm_source=github&utm_medium=readme&utm_campaign=internships) (free, no account). Last update: 2026-12-22 06:21 UTC.
+Read from employers' public job boards (Greenhouse, Workday, Lever, Ashby, SmartRecruiters and more) and refreshed every 30 minutes by [swejoblists.com](https://swejoblists.com/?type=internship&utm_source=github&utm_medium=readme&utm_campaign=internships) (free, no account). Last update: 2026-12-22 15:43 UTC.
 
 This file lists every open role, whatever its H-1B label. The [README](README.md) shows only the roles labelled H-1B 🟢 Yes or 🟡 Likely.
 
 Looking for new grad roles? See [TheoXiong7/2027-New-Grad-SWE-Jobs](https://github.com/TheoXiong7/2027-New-Grad-SWE-Jobs).
 
-**2,980 open roles** from **868 companies**, **386** added in the last 7 days. Filters, company pages and match scores: [swejoblists.com/?type=internship](https://swejoblists.com/?type=internship&utm_source=github&utm_medium=readme&utm_campaign=internships).
+**2,973 open roles** from **862 companies**, **358** added in the last 7 days. Filters, company pages and match scores: [swejoblists.com/?type=internship](https://swejoblists.com/?type=internship&utm_source=github&utm_medium=readme&utm_campaign=internships).
 
 **H-1B column**: 🟢 Yes / 🟡 Likely / 🟠 Unlikely / 🔴 No = how likely the employer sponsors an H-1B visa for the role; — = not labelled yet. A model reads each posting; it is a screen, not a guarantee.
 
@@ -14,6 +14,8 @@ Looking for new grad roles? See [TheoXiong7/2027-New-Grad-SWE-Jobs](https://gith
 
 | Company | Role | Location | H-1B | Posted |
 |---|---|---|:---:|---|
+| [PNC Financial Services](https://swejoblists.com/company/pnc-financial-services?utm_source=github&utm_medium=readme&utm_campaign=internships) | [Technology Undergraduate Intern](https://swejoblists.com/jobs/technology-undergraduate-intern-pnc-financial-services-54143?utm_source=github&utm_medium=readme&utm_campaign=internships) | 6 locations​Cleveland | 🔴 No | 0d |
+| [Bosch](https://swejoblists.com/company/bosch?utm_source=github&utm_medium=readme&utm_campaign=internships) | [Software Engineering Intern – Agentic AI Platform](https://swejoblists.com/jobs/software-engineering-intern-agentic-ai-platform-bosch-54142?utm_source=github&utm_medium=readme&utm_campaign=internships) | Sunnyvale, CA, United States | 🟡 Likely | 0d |
 | [Bosch](https://swejoblists.com/company/bosch?utm_source=github&utm_medium=readme&utm_campaign=internships) | [\[SX/BSV-VN\] Android Engineer Intern (Embedded/​Automotive domain)](https://swejoblists.com/jobs/sx-bsv-vn-android-engineer-intern-embedded-automotive-domain-bosch-54125?utm_source=github&utm_medium=readme&utm_campaign=internships) | Ho Chi Minh, , Vietnam | 🟠 Unlikely | 0d |
 | [Seagate Technology](https://swejoblists.com/company/seagate-technology?utm_source=github&utm_medium=readme&utm_campaign=internships) | [IT Intern](https://swejoblists.com/jobs/it-intern-seagate-technology-54123?utm_source=github&utm_medium=readme&utm_campaign=internships) | Londonderry | 🔴 No | 0d |
 | [Seagate Technology](https://swejoblists.com/company/seagate-technology?utm_source=github&utm_medium=readme&utm_campaign=internships) | [Software Engineer Intern - Edge Engineering, Client Software](https://swejoblists.com/jobs/software-engineer-intern-edge-engineering-client-software-seagate-technology-54122?utm_source=github&utm_medium=readme&utm_campaign=internships) | 6 locations​Bloomington | 🟡 Likely | 0d |
@@ -1012,10 +1014,8 @@ Looking for new grad roles? See [TheoXiong7/2027-New-Grad-SWE-Jobs](https://gith
 | [iCapital Network](https://swejoblists.com/company/icapital-network?utm_source=github&utm_medium=readme&utm_campaign=internships) | [Pre-Investments Technology Intern](https://swejoblists.com/jobs/pre-investments-technology-intern-icapital-network-52063?utm_source=github&utm_medium=readme&utm_campaign=internships) | NYC | 🔴 No | Dec 3 |
 | [General Dynamics Information Technology](https://swejoblists.com/company/general-dynamics-information-technology?utm_source=github&utm_medium=readme&utm_campaign=internships) | [Software Development Intern](https://swejoblists.com/jobs/software-development-intern-general-dynamics-information-technology-52062?utm_source=github&utm_medium=readme&utm_campaign=internships) | Falls Church | 🔴 No | Dec 3 |
 | [Podium](https://swejoblists.com/company/podium?utm_source=github&utm_medium=readme&utm_campaign=internships) | [Software Engineering Intern](https://swejoblists.com/jobs/software-engineering-intern-podium-52039?utm_source=github&utm_medium=readme&utm_campaign=internships) | Lehi | 🟡 Likely | Dec 3 |
-| [Minitab](https://swejoblists.com/company/minitab?utm_source=github&utm_medium=readme&utm_campaign=internships) | [DevOps Software Engineering Intern](https://swejoblists.com/jobs/devops-software-engineering-intern-minitab-52038?utm_source=github&utm_medium=readme&utm_campaign=internships) | State College | 🔴 No | Dec 3 |
-| [Garmin](https://swejoblists.com/company/garmin?utm_source=github&utm_medium=readme&utm_campaign=internships) | [Software Engineer Intern](https://swejoblists.com/jobs/software-engineer-intern-garmin-52037?utm_source=github&utm_medium=readme&utm_campaign=internships) | Olathe | 🟡 Likely | Dec 3 |
 
-Showing the first 1,000 of 2,980 roles: this file holds at most 1,000 rows (about 400 KB) so GitHub shows it in full. See all 2,980 open roles on [swejoblists.com/?type=internship](https://swejoblists.com/?type=internship&utm_source=github&utm_medium=readme&utm_campaign=internships).
+Showing the first 1,000 of 2,973 roles: this file holds at most 1,000 rows (about 400 KB) so GitHub shows it in full. See all 2,973 open roles on [swejoblists.com/?type=internship](https://swejoblists.com/?type=internship&utm_source=github&utm_medium=readme&utm_campaign=internships).
 
 ---
 
