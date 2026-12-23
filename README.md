@@ -1,12 +1,12 @@
 # Summer 2027 Software Engineering Internships
 
-Read from employers' public job boards (Greenhouse, Workday, Lever, Ashby, SmartRecruiters and more) and refreshed every 30 minutes by [swejoblists.com](https://swejoblists.com/?type=internship&utm_source=github&utm_medium=readme&utm_campaign=internships) (free, no account). Last update: 2026-12-23 08:39 UTC.
+Read from employers' public job boards (Greenhouse, Workday, Lever, Ashby, SmartRecruiters and more) and refreshed every 30 minutes by [swejoblists.com](https://swejoblists.com/?type=internship&utm_source=github&utm_medium=readme&utm_campaign=internships) (free, no account). Last update: 2026-12-23 17:08 UTC.
 
 This list shows only the roles labelled H-1B 🟢 Yes or 🟡 Likely. Every open role, whatever its label, is in [ALL_ROLES.md](ALL_ROLES.md).
 
 Looking for new grad roles? See [TheoXiong7/2027-New-Grad-SWE-Jobs](https://github.com/TheoXiong7/2027-New-Grad-SWE-Jobs).
 
-**Showing 823 of 2,963 open roles**: the ones labelled H-1B 🟢 Yes or 🟡 Likely, from **289 companies**, **81** added in the last 7 days. The other 2,140 (🟠 Unlikely, 🔴 No or not labelled yet) are in [ALL_ROLES.md](ALL_ROLES.md). Filters, company pages and match scores: [swejoblists.com/?type=internship](https://swejoblists.com/?type=internship&utm_source=github&utm_medium=readme&utm_campaign=internships).
+**Showing 827 of 2,977 open roles**: the ones labelled H-1B 🟢 Yes or 🟡 Likely, from **292 companies**, **85** added in the last 7 days. The other 2,150 (🟠 Unlikely, 🔴 No or not labelled yet) are in [ALL_ROLES.md](ALL_ROLES.md). Filters, company pages and match scores: [swejoblists.com/?type=internship](https://swejoblists.com/?type=internship&utm_source=github&utm_medium=readme&utm_campaign=internships).
 
 **H-1B column**: 🟢 Yes / 🟡 Likely = how likely the employer sponsors an H-1B visa for the role. A model reads each posting; it is a screen, not a guarantee.
 
@@ -14,6 +14,10 @@ Looking for new grad roles? See [TheoXiong7/2027-New-Grad-SWE-Jobs](https://gith
 
 | Company | Role | Location | H-1B | Posted |
 |---|---|---|:---:|---|
+| [Nowadays](https://swejoblists.com/company/nowadays?utm_source=github&utm_medium=readme&utm_campaign=internships) | [Winter Product Engineer Intern](https://swejoblists.com/jobs/winter-product-engineer-intern-nowadays-54266?utm_source=github&utm_medium=readme&utm_campaign=internships) | San Francisco | 🟡 Likely | 0d |
+| [SPS Commerce](https://swejoblists.com/company/sps-commerce?utm_source=github&utm_medium=readme&utm_campaign=internships) | [Software Engineer Intern](https://swejoblists.com/jobs/software-engineer-intern-sps-commerce-54265?utm_source=github&utm_medium=readme&utm_campaign=internships) | Minneapolis | 🟡 Likely | 0d |
+| [Qube Research & Technologies](https://swejoblists.com/company/qube-research-technologies?utm_source=github&utm_medium=readme&utm_campaign=internships) | [2027 - Internship, Quantitative Research](https://swejoblists.com/jobs/2027-internship-quantitative-research-qube-research-technologies-54260?utm_source=github&utm_medium=readme&utm_campaign=internships) | Houston | 🟡 Likely | 0d |
+| [QuEra Computing](https://swejoblists.com/company/quera-computing?utm_source=github&utm_medium=readme&utm_campaign=internships) | [Applied AI Engineer-Intern](https://swejoblists.com/jobs/applied-ai-engineer-intern-quera-computing-54250?utm_source=github&utm_medium=readme&utm_campaign=internships) | Boston, MA, USA | 🟡 Likely | 0d |
 | [Infleqtion](https://swejoblists.com/company/infleqtion?utm_source=github&utm_medium=readme&utm_campaign=internships) | [Quantum Software Intern](https://swejoblists.com/jobs/quantum-software-intern-infleqtion-54231?utm_source=github&utm_medium=readme&utm_campaign=internships) | Chicago | 🟡 Likely | 0d |
 | [Tapestry](https://swejoblists.com/company/tapestry?utm_source=github&utm_medium=readme&utm_campaign=internships) | [2027 Intern, Software Engineering (Backend)](https://swejoblists.com/jobs/2027-intern-software-engineering-backend-tapestry-54220?utm_source=github&utm_medium=readme&utm_campaign=internships) | New York, NY | 🟡 Likely | 1d |
 | [Waymo](https://swejoblists.com/company/waymo?utm_source=github&utm_medium=readme&utm_campaign=internships) | [2027 Summer Intern, MS/PhD, Machine Learning Intern](https://swejoblists.com/jobs/2027-summer-intern-ms-phd-machine-learning-intern-waymo-54216?utm_source=github&utm_medium=readme&utm_campaign=internships) | Mountain View, California | 🟡 Likely | 1d |
