@@ -1,12 +1,12 @@
 # Summer 2027 Software Engineering Internships
 
-Read from employers' public job boards (Greenhouse, Workday, Lever, Ashby, SmartRecruiters and more) and refreshed every 30 minutes by [swejoblists.com](https://swejoblists.com/?type=internship&utm_source=github&utm_medium=readme&utm_campaign=internships) (free, no account). Last update: 2026-12-25 19:41 UTC.
+Read from employers' public job boards (Greenhouse, Workday, Lever, Ashby, SmartRecruiters and more) and refreshed every 30 minutes by [swejoblists.com](https://swejoblists.com/?type=internship&utm_source=github&utm_medium=readme&utm_campaign=internships) (free, no account). Last update: 2026-12-25 23:50 UTC.
 
 This list shows only the roles labelled H-1B 🟢 Yes or 🟡 Likely. Every open role, whatever its label, is in [ALL_ROLES.md](ALL_ROLES.md).
 
 Looking for new grad roles? See [TheoXiong7/2027-New-Grad-SWE-Jobs](https://github.com/TheoXiong7/2027-New-Grad-SWE-Jobs).
 
-**Showing 804 of 2,905 open roles**: the ones labelled H-1B 🟢 Yes or 🟡 Likely, from **288 companies**, **70** added in the last 7 days. The other 2,101 (🟠 Unlikely, 🔴 No or not labelled yet) are in [ALL_ROLES.md](ALL_ROLES.md). Filters, company pages and match scores: [swejoblists.com/?type=internship](https://swejoblists.com/?type=internship&utm_source=github&utm_medium=readme&utm_campaign=internships).
+**Showing 805 of 2,906 open roles**: the ones labelled H-1B 🟢 Yes or 🟡 Likely, from **288 companies**, **62** added in the last 7 days. The other 2,101 (🟠 Unlikely, 🔴 No or not labelled yet) are in [ALL_ROLES.md](ALL_ROLES.md). Filters, company pages and match scores: [swejoblists.com/?type=internship](https://swejoblists.com/?type=internship&utm_source=github&utm_medium=readme&utm_campaign=internships).
 
 **H-1B column**: 🟢 Yes / 🟡 Likely = how likely the employer sponsors an H-1B visa for the role. A model reads each posting; it is a screen, not a guarantee.
 
@@ -14,6 +14,7 @@ Looking for new grad roles? See [TheoXiong7/2027-New-Grad-SWE-Jobs](https://gith
 
 | Company | Role | Location | H-1B | Posted |
 |---|---|---|:---:|---|
+| [Astera Labs](https://swejoblists.com/company/astera-labs?utm_source=github&utm_medium=readme&utm_campaign=internships) | [Product Applications Engineer Intern (Custom Silicon)](https://swejoblists.com/jobs/product-applications-engineer-intern-custom-silicon-astera-labs-54503?utm_source=github&utm_medium=readme&utm_campaign=internships) | San Jose, CA | 🟡 Likely | 0d |
 | [Ventrilo.ai](https://swejoblists.com/company/ventrilo-ai?utm_source=github&utm_medium=readme&utm_campaign=internships) | [Software Engineer Intern](https://swejoblists.com/jobs/software-engineer-intern-ventrilo-ai-54447?utm_source=github&utm_medium=readme&utm_campaign=internships) | Palo Alto | 🟡 Likely | 0d |
 | [Siemens](https://swejoblists.com/company/siemens?utm_source=github&utm_medium=readme&utm_campaign=internships) | [AI Software Developer Intern - T&I](https://swejoblists.com/jobs/ai-software-developer-intern-t-i-siemens-54419?utm_source=github&utm_medium=readme&utm_campaign=internships) | Mason | 🟡 Likely | 0d |
 | [Siemens](https://swejoblists.com/company/siemens?utm_source=github&utm_medium=readme&utm_campaign=internships) | [Infrastructure & Security Software Engineer Intern - Electronic Board Systems](https://swejoblists.com/jobs/infrastructure-security-software-engineer-intern-electronic-board-systems-siemens-54417?utm_source=github&utm_medium=readme&utm_campaign=internships) | Remote in USA | 🟡 Likely | 0d |
