@@ -1,12 +1,12 @@
 # Summer 2027 Software Engineering Internships: All Roles
 
-Read from employers' public job boards (Greenhouse, Workday, Lever, Ashby, SmartRecruiters and more) and refreshed every 30 minutes by [swejoblists.com](https://swejoblists.com/?type=internship&utm_source=github&utm_medium=readme&utm_campaign=internships) (free, no account). Last update: 2026-12-25 00:00 UTC.
+Read from employers' public job boards (Greenhouse, Workday, Lever, Ashby, SmartRecruiters and more) and refreshed every 30 minutes by [swejoblists.com](https://swejoblists.com/?type=internship&utm_source=github&utm_medium=readme&utm_campaign=internships) (free, no account). Last update: 2026-12-25 05:34 UTC.
 
 This file lists every open role, whatever its H-1B label. The [README](README.md) shows only the roles labelled H-1B 🟢 Yes or 🟡 Likely.
 
 Looking for new grad roles? See [TheoXiong7/2027-New-Grad-SWE-Jobs](https://github.com/TheoXiong7/2027-New-Grad-SWE-Jobs).
 
-**2,947 open roles** from **862 companies**, **280** added in the last 7 days. Filters, company pages and match scores: [swejoblists.com/?type=internship](https://swejoblists.com/?type=internship&utm_source=github&utm_medium=readme&utm_campaign=internships).
+**2,909 open roles** from **854 companies**, **262** added in the last 7 days. Filters, company pages and match scores: [swejoblists.com/?type=internship](https://swejoblists.com/?type=internship&utm_source=github&utm_medium=readme&utm_campaign=internships).
 
 **H-1B column**: 🟢 Yes / 🟡 Likely / 🟠 Unlikely / 🔴 No = how likely the employer sponsors an H-1B visa for the role; — = not labelled yet. A model reads each posting; it is a screen, not a guarantee.
 
@@ -1015,7 +1015,7 @@ Looking for new grad roles? See [TheoXiong7/2027-New-Grad-SWE-Jobs](https://gith
 | [T-Mobile](https://swejoblists.com/company/t-mobile?utm_source=github&utm_medium=readme&utm_campaign=internships) | [Summer 2027 Software Engineering Intern](https://swejoblists.com/jobs/summer-2027-software-engineering-intern-t-mobile-52271?utm_source=github&utm_medium=readme&utm_campaign=internships) | Atlanta | 🟠 Unlikely | Dec 4 |
 | [T-Mobile](https://swejoblists.com/company/t-mobile?utm_source=github&utm_medium=readme&utm_campaign=internships) | [Summer 2027 Software Engineering - AI & Data Intelligence Internship](https://swejoblists.com/jobs/summer-2027-software-engineering-ai-data-intelligence-internship-t-mobile-52270?utm_source=github&utm_medium=readme&utm_campaign=internships) | Bellevue | 🟠 Unlikely | Dec 4 |
 
-Showing the first 1,000 of 2,947 roles: this file holds at most 1,000 rows (about 400 KB) so GitHub shows it in full. See all 2,947 open roles on [swejoblists.com/?type=internship](https://swejoblists.com/?type=internship&utm_source=github&utm_medium=readme&utm_campaign=internships).
+Showing the first 1,000 of 2,909 roles: this file holds at most 1,000 rows (about 400 KB) so GitHub shows it in full. See all 2,909 open roles on [swejoblists.com/?type=internship](https://swejoblists.com/?type=internship&utm_source=github&utm_medium=readme&utm_campaign=internships).
 
 ---
 
