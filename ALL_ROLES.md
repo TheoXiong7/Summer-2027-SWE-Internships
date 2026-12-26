@@ -1,12 +1,12 @@
 # Summer 2027 Software Engineering Internships: All Roles
 
-Read from employers' public job boards (Greenhouse, Workday, Lever, Ashby, SmartRecruiters and more) and refreshed every 30 minutes by [swejoblists.com](https://swejoblists.com/?type=internship&utm_source=github&utm_medium=readme&utm_campaign=internships) (free, no account). Last update: 2026-12-26 18:43 UTC.
+Read from employers' public job boards (Greenhouse, Workday, Lever, Ashby, SmartRecruiters and more) and refreshed every 30 minutes by [swejoblists.com](https://swejoblists.com/?type=internship&utm_source=github&utm_medium=readme&utm_campaign=internships) (free, no account). Last update: 2026-12-26 23:29 UTC.
 
 This file lists every open role, whatever its H-1B label. The [README](README.md) shows only the roles labelled H-1B 🟢 Yes or 🟡 Likely.
 
 Looking for new grad roles? See [TheoXiong7/2027-New-Grad-SWE-Jobs](https://github.com/TheoXiong7/2027-New-Grad-SWE-Jobs).
 
-**2,920 open roles** from **870 companies**, **219** added in the last 7 days. Filters, company pages and match scores: [swejoblists.com/?type=internship](https://swejoblists.com/?type=internship&utm_source=github&utm_medium=readme&utm_campaign=internships).
+**2,913 open roles** from **869 companies**, **220** added in the last 7 days. Filters, company pages and match scores: [swejoblists.com/?type=internship](https://swejoblists.com/?type=internship&utm_source=github&utm_medium=readme&utm_campaign=internships).
 
 **H-1B column**: 🟢 Yes / 🟡 Likely / 🟠 Unlikely / 🔴 No = how likely the employer sponsors an H-1B visa for the role; — = not labelled yet. A model reads each posting; it is a screen, not a guarantee.
 
@@ -209,6 +209,7 @@ Looking for new grad roles? See [TheoXiong7/2027-New-Grad-SWE-Jobs](https://gith
 | [Apex Technology](https://swejoblists.com/company/apex-technology?utm_source=github&utm_medium=readme&utm_campaign=internships) | [Software Engineering - FPGA Internship - Summer 2027](https://swejoblists.com/jobs/software-engineering-fpga-internship-summer-2027-apex-technology-53988?utm_source=github&utm_medium=readme&utm_campaign=internships) | Los Angeles | 🟠 Unlikely | Dec 19 |
 | [Ambiq](https://swejoblists.com/company/ambiq?utm_source=github&utm_medium=readme&utm_campaign=internships) | [MCU Software Security Summer Intern](https://swejoblists.com/jobs/mcu-software-security-summer-intern-ambiq-53987?utm_source=github&utm_medium=readme&utm_campaign=internships) | Austin | 🔴 No | Dec 19 |
 | [Exowatt](https://swejoblists.com/company/exowatt?utm_source=github&utm_medium=readme&utm_campaign=internships) | [Physical Systems & AI Spring Intern (Austin)](https://swejoblists.com/jobs/physical-systems-ai-spring-intern-austin-exowatt-53983?utm_source=github&utm_medium=readme&utm_campaign=internships) | Austin, TX | 🟠 Unlikely | Dec 19 |
+| [Publishers Circulation Fulfillment](https://swejoblists.com/company/publishers-circulation-fulfillment?utm_source=github&utm_medium=readme&utm_campaign=internships) | [IT Intern - Software Development](https://swejoblists.com/jobs/it-intern-software-development-publishers-circulation-fulfillment-54571?utm_source=github&utm_medium=readme&utm_campaign=internships) | Remote in USA | 🔴 No | Dec 18 |
 | [New Western Acquisitions](https://swejoblists.com/company/new-western-acquisitions?utm_source=github&utm_medium=readme&utm_campaign=internships) | [Software Development Intern](https://swejoblists.com/jobs/software-development-intern-new-western-acquisitions-54150?utm_source=github&utm_medium=readme&utm_campaign=internships) | Irving | 🟠 Unlikely | Dec 18 |
 | [Proofpoint](https://swejoblists.com/company/proofpoint?utm_source=github&utm_medium=readme&utm_campaign=internships) | [Software Engineer Intern](https://swejoblists.com/jobs/software-engineer-intern-proofpoint-54002?utm_source=github&utm_medium=readme&utm_campaign=internships) | Sunnyvale | 🟡 Likely | Dec 18 |
 | [Moog](https://swejoblists.com/company/moog?utm_source=github&utm_medium=readme&utm_campaign=internships) | [Intern - Design Engineering - Embedded Systems](https://swejoblists.com/jobs/intern-design-engineering-embedded-systems-moog-54001?utm_source=github&utm_medium=readme&utm_campaign=internships) | Blacksburg | 🟠 Unlikely | Dec 18 |
@@ -1013,9 +1014,8 @@ Looking for new grad roles? See [TheoXiong7/2027-New-Grad-SWE-Jobs](https://gith
 | [CodeRabbit](https://swejoblists.com/company/coderabbit?utm_source=github&utm_medium=readme&utm_campaign=internships) | [Software Engineer - Intern](https://swejoblists.com/jobs/software-engineer-intern-coderabbit-52394?utm_source=github&utm_medium=readme&utm_campaign=internships) | San Francisco | 🟡 Likely | Dec 7 |
 | [GRVTY](https://swejoblists.com/company/grvty?utm_source=github&utm_medium=readme&utm_campaign=internships) | [AI Scientist Intern](https://swejoblists.com/jobs/ai-scientist-intern-grvty-52391?utm_source=github&utm_medium=readme&utm_campaign=internships) | Cambridge, Massachusetts, United States | 🔴 No | Dec 7 |
 | [Robert Bosch Venture Capital](https://swejoblists.com/company/robert-bosch-venture-capital?utm_source=github&utm_medium=readme&utm_campaign=internships) | [AI for Embedded System Intern](https://swejoblists.com/jobs/ai-for-embedded-system-intern-robert-bosch-venture-capital-52390?utm_source=github&utm_medium=readme&utm_campaign=internships) | Pittsburgh, PA, United States | 🟡 Likely | Dec 7 |
-| [Pinterest](https://swejoblists.com/company/pinterest?utm_source=github&utm_medium=readme&utm_campaign=internships) | [Software Engineer Intern, AI Enablement (USA)](https://swejoblists.com/jobs/software-engineer-intern-ai-enablement-usa-pinterest-52386?utm_source=github&utm_medium=readme&utm_campaign=internships) | San Francisco, CA, US; Seattle, WA, US | 🔴 No | Dec 7 |
 
-Showing the first 1,000 of 2,920 roles: this file holds at most 1,000 rows (about 400 KB) so GitHub shows it in full. See all 2,920 open roles on [swejoblists.com/?type=internship](https://swejoblists.com/?type=internship&utm_source=github&utm_medium=readme&utm_campaign=internships).
+Showing the first 1,000 of 2,913 roles: this file holds at most 1,000 rows (about 400 KB) so GitHub shows it in full. See all 2,913 open roles on [swejoblists.com/?type=internship](https://swejoblists.com/?type=internship&utm_source=github&utm_medium=readme&utm_campaign=internships).
 
 ---
 
