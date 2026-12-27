@@ -1,12 +1,12 @@
 # Summer 2027 Software Engineering Internships
 
-Read from employers' public job boards (Greenhouse, Workday, Lever, Ashby, SmartRecruiters and more) and refreshed every 30 minutes by [swejoblists.com](https://swejoblists.com/?type=internship&utm_source=github&utm_medium=readme&utm_campaign=internships) (free, no account). Last update: 2026-12-27 12:57 UTC.
+Read from employers' public job boards (Greenhouse, Workday, Lever, Ashby, SmartRecruiters and more) and refreshed every 30 minutes by [swejoblists.com](https://swejoblists.com/?type=internship&utm_source=github&utm_medium=readme&utm_campaign=internships) (free, no account). Last update: 2026-12-27 18:46 UTC.
 
 This list shows only the roles labelled H-1B 🟢 Yes or 🟡 Likely. Every open role, whatever its label, is in [ALL_ROLES.md](ALL_ROLES.md).
 
 Looking for new grad roles? See [TheoXiong7/2027-New-Grad-SWE-Jobs](https://github.com/TheoXiong7/2027-New-Grad-SWE-Jobs).
 
-**Showing 810 of 2,912 open roles**: the ones labelled H-1B 🟢 Yes or 🟡 Likely, from **292 companies**, **57** added in the last 7 days. The other 2,102 (🟠 Unlikely, 🔴 No or not labelled yet) are in [ALL_ROLES.md](ALL_ROLES.md). Filters, company pages and match scores: [swejoblists.com/?type=internship](https://swejoblists.com/?type=internship&utm_source=github&utm_medium=readme&utm_campaign=internships).
+**Showing 811 of 2,922 open roles**: the ones labelled H-1B 🟢 Yes or 🟡 Likely, from **292 companies**, **58** added in the last 7 days. The other 2,111 (🟠 Unlikely, 🔴 No or not labelled yet) are in [ALL_ROLES.md](ALL_ROLES.md). Filters, company pages and match scores: [swejoblists.com/?type=internship](https://swejoblists.com/?type=internship&utm_source=github&utm_medium=readme&utm_campaign=internships).
 
 **H-1B column**: 🟢 Yes / 🟡 Likely = how likely the employer sponsors an H-1B visa for the role. A model reads each posting; it is a screen, not a guarantee.
 
@@ -32,6 +32,7 @@ Looking for new grad roles? See [TheoXiong7/2027-New-Grad-SWE-Jobs](https://gith
 | [Guardant Health](https://swejoblists.com/company/guardant-health?utm_source=github&utm_medium=readme&utm_campaign=internships) | [Software Engineer Intern](https://swejoblists.com/jobs/software-engineer-intern-guardant-health-54348?utm_source=github&utm_medium=readme&utm_campaign=internships) | Palo Alto | 🟡 Likely | 3d |
 | [Guardant Health](https://swejoblists.com/company/guardant-health?utm_source=github&utm_medium=readme&utm_campaign=internships) | [Web Applications Intern](https://swejoblists.com/jobs/web-applications-intern-guardant-health-54347?utm_source=github&utm_medium=readme&utm_campaign=internships) | Palo Alto | 🟡 Likely | 3d |
 | [Guardant Health](https://swejoblists.com/company/guardant-health?utm_source=github&utm_medium=readme&utm_campaign=internships) | [Software AI Intern](https://swejoblists.com/jobs/software-ai-intern-guardant-health-54346?utm_source=github&utm_medium=readme&utm_campaign=internships) | Palo Alto | 🟡 Likely | 3d |
+| [SPS Commerce](https://swejoblists.com/company/sps-commerce?utm_source=github&utm_medium=readme&utm_campaign=internships) | [Software Engineer Intern](https://swejoblists.com/jobs/software-engineer-intern-sps-commerce-54585?utm_source=github&utm_medium=readme&utm_campaign=internships) | Minneapolis | 🟡 Likely | 4d |
 | [Primordiant](https://swejoblists.com/company/primordiant?utm_source=github&utm_medium=readme&utm_campaign=internships) | [Intern, Robot Software](https://swejoblists.com/jobs/intern-robot-software-primordiant-54440?utm_source=github&utm_medium=readme&utm_campaign=internships) | Menlo Park | 🟡 Likely | 4d |
 | [VIAVI](https://swejoblists.com/company/viavi?utm_source=github&utm_medium=readme&utm_campaign=internships) | [Software Engineering Co-Op](https://swejoblists.com/jobs/software-engineering-co-op-viavi-54368?utm_source=github&utm_medium=readme&utm_campaign=internships) | Bothell | 🟡 Likely | 4d |
 | [CLO Virtual Fashion](https://swejoblists.com/company/clo-virtual-fashion?utm_source=github&utm_medium=readme&utm_campaign=internships) | [R&D Intern 🎓](https://swejoblists.com/jobs/r-d-intern-clo-virtual-fashion-54341?utm_source=github&utm_medium=readme&utm_campaign=internships) | United States | 🟡 Likely | 3d |
