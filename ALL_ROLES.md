@@ -1,12 +1,12 @@
 # Summer 2027 Software Engineering Internships: All Roles
 
-Read from employers' public job boards (Greenhouse, Workday, Lever, Ashby, SmartRecruiters and more) and refreshed every 30 minutes by [swejoblists.com](https://swejoblists.com/?type=internship&utm_source=github&utm_medium=readme&utm_campaign=internships) (free, no account). Last update: 2026-12-27 05:18 UTC.
+Read from employers' public job boards (Greenhouse, Workday, Lever, Ashby, SmartRecruiters and more) and refreshed every 30 minutes by [swejoblists.com](https://swejoblists.com/?type=internship&utm_source=github&utm_medium=readme&utm_campaign=internships) (free, no account). Last update: 2026-12-27 12:57 UTC.
 
 This file lists every open role, whatever its H-1B label. The [README](README.md) shows only the roles labelled H-1B 🟢 Yes or 🟡 Likely.
 
 Looking for new grad roles? See [TheoXiong7/2027-New-Grad-SWE-Jobs](https://github.com/TheoXiong7/2027-New-Grad-SWE-Jobs).
 
-**2,911 open roles** from **868 companies**, **223** added in the last 7 days. Filters, company pages and match scores: [swejoblists.com/?type=internship](https://swejoblists.com/?type=internship&utm_source=github&utm_medium=readme&utm_campaign=internships).
+**2,912 open roles** from **868 companies**, **224** added in the last 7 days. Filters, company pages and match scores: [swejoblists.com/?type=internship](https://swejoblists.com/?type=internship&utm_source=github&utm_medium=readme&utm_campaign=internships).
 
 **H-1B column**: 🟢 Yes / 🟡 Likely / 🟠 Unlikely / 🔴 No = how likely the employer sponsors an H-1B visa for the role; — = not labelled yet. A model reads each posting; it is a screen, not a guarantee.
 
@@ -14,6 +14,7 @@ Looking for new grad roles? See [TheoXiong7/2027-New-Grad-SWE-Jobs](https://gith
 
 | Company | Role | Location | H-1B | Posted |
 |---|---|---|:---:|---|
+| [CLEAR](https://swejoblists.com/company/clear?utm_source=github&utm_medium=readme&utm_campaign=internships) | [Engineering Intern](https://swejoblists.com/jobs/engineering-intern-clear-54577?utm_source=github&utm_medium=readme&utm_campaign=internships) | NYC | 🟡 Likely | 0d |
 | [CLEAR](https://swejoblists.com/company/clear?utm_source=github&utm_medium=readme&utm_campaign=internships) | [Engineering Intern](https://swejoblists.com/jobs/engineering-intern-clear-54576?utm_source=github&utm_medium=readme&utm_campaign=internships) | New York, NY, United States | 🟡 Likely | 0d |
 | [CLEAR](https://swejoblists.com/company/clear?utm_source=github&utm_medium=readme&utm_campaign=internships) | [Conversational AI & Member Experience Intern](https://swejoblists.com/jobs/conversational-ai-member-experience-intern-clear-54574?utm_source=github&utm_medium=readme&utm_campaign=internships) | New York, New York, United States | 🟡 Likely | 0d |
 | [CLEAR](https://swejoblists.com/company/clear?utm_source=github&utm_medium=readme&utm_campaign=internships) | [Brand Protection & Security Intelligence Intern](https://swejoblists.com/jobs/brand-protection-security-intelligence-intern-clear-54573?utm_source=github&utm_medium=readme&utm_campaign=internships) | New York, New York, United States | 🟠 Unlikely | 0d |
@@ -1013,9 +1014,8 @@ Looking for new grad roles? See [TheoXiong7/2027-New-Grad-SWE-Jobs](https://gith
 | [iCapital Network](https://swejoblists.com/company/icapital-network?utm_source=github&utm_medium=readme&utm_campaign=internships) | [Platform Infrastructure - Summer 2027 Intern](https://swejoblists.com/jobs/platform-infrastructure-summer-2027-intern-icapital-network-52401?utm_source=github&utm_medium=readme&utm_campaign=internships) | New York, New York, United States | 🔴 No | Dec 7 |
 | [Veolia](https://swejoblists.com/company/veolia?utm_source=github&utm_medium=readme&utm_campaign=internships) | [Field Engineering Intern](https://swejoblists.com/jobs/field-engineering-intern-veolia-52400?utm_source=github&utm_medium=readme&utm_campaign=internships) | Commerce City, CO, United States | 🔴 No | Dec 7 |
 | [Intuitive](https://swejoblists.com/company/intuitive?utm_source=github&utm_medium=readme&utm_campaign=internships) | [Computer Vision Engineering Intern](https://swejoblists.com/jobs/computer-vision-engineering-intern-intuitive-52396?utm_source=github&utm_medium=readme&utm_campaign=internships) | Sunnyvale, CA, United States | 🟠 Unlikely | Dec 7 |
-| [Waymo](https://swejoblists.com/company/waymo?utm_source=github&utm_medium=readme&utm_campaign=internships) | [2027 Summer Intern, MS/PhD, Waymo Planner Technology - Machine Learning Engineer](https://swejoblists.com/jobs/2027-summer-intern-ms-phd-waymo-planner-technology-machine-learning-engineer-waymo-52395?utm_source=github&utm_medium=readme&utm_campaign=internships) | Mountain View, California | 🟡 Likely | Dec 7 |
 
-Showing the first 1,000 of 2,911 roles: this file holds at most 1,000 rows (about 400 KB) so GitHub shows it in full. See all 2,911 open roles on [swejoblists.com/?type=internship](https://swejoblists.com/?type=internship&utm_source=github&utm_medium=readme&utm_campaign=internships).
+Showing the first 1,000 of 2,912 roles: this file holds at most 1,000 rows (about 400 KB) so GitHub shows it in full. See all 2,912 open roles on [swejoblists.com/?type=internship](https://swejoblists.com/?type=internship&utm_source=github&utm_medium=readme&utm_campaign=internships).
 
 ---
 

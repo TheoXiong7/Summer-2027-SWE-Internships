@@ -1,12 +1,12 @@
 # Summer 2027 Software Engineering Internships
 
-Read from employers' public job boards (Greenhouse, Workday, Lever, Ashby, SmartRecruiters and more) and refreshed every 30 minutes by [swejoblists.com](https://swejoblists.com/?type=internship&utm_source=github&utm_medium=readme&utm_campaign=internships) (free, no account). Last update: 2026-12-27 05:18 UTC.
+Read from employers' public job boards (Greenhouse, Workday, Lever, Ashby, SmartRecruiters and more) and refreshed every 30 minutes by [swejoblists.com](https://swejoblists.com/?type=internship&utm_source=github&utm_medium=readme&utm_campaign=internships) (free, no account). Last update: 2026-12-27 12:57 UTC.
 
 This list shows only the roles labelled H-1B 🟢 Yes or 🟡 Likely. Every open role, whatever its label, is in [ALL_ROLES.md](ALL_ROLES.md).
 
 Looking for new grad roles? See [TheoXiong7/2027-New-Grad-SWE-Jobs](https://github.com/TheoXiong7/2027-New-Grad-SWE-Jobs).
 
-**Showing 809 of 2,911 open roles**: the ones labelled H-1B 🟢 Yes or 🟡 Likely, from **292 companies**, **56** added in the last 7 days. The other 2,102 (🟠 Unlikely, 🔴 No or not labelled yet) are in [ALL_ROLES.md](ALL_ROLES.md). Filters, company pages and match scores: [swejoblists.com/?type=internship](https://swejoblists.com/?type=internship&utm_source=github&utm_medium=readme&utm_campaign=internships).
+**Showing 810 of 2,912 open roles**: the ones labelled H-1B 🟢 Yes or 🟡 Likely, from **292 companies**, **57** added in the last 7 days. The other 2,102 (🟠 Unlikely, 🔴 No or not labelled yet) are in [ALL_ROLES.md](ALL_ROLES.md). Filters, company pages and match scores: [swejoblists.com/?type=internship](https://swejoblists.com/?type=internship&utm_source=github&utm_medium=readme&utm_campaign=internships).
 
 **H-1B column**: 🟢 Yes / 🟡 Likely = how likely the employer sponsors an H-1B visa for the role. A model reads each posting; it is a screen, not a guarantee.
 
@@ -14,6 +14,7 @@ Looking for new grad roles? See [TheoXiong7/2027-New-Grad-SWE-Jobs](https://gith
 
 | Company | Role | Location | H-1B | Posted |
 |---|---|---|:---:|---|
+| [CLEAR](https://swejoblists.com/company/clear?utm_source=github&utm_medium=readme&utm_campaign=internships) | [Engineering Intern](https://swejoblists.com/jobs/engineering-intern-clear-54577?utm_source=github&utm_medium=readme&utm_campaign=internships) | NYC | 🟡 Likely | 0d |
 | [CLEAR](https://swejoblists.com/company/clear?utm_source=github&utm_medium=readme&utm_campaign=internships) | [Engineering Intern](https://swejoblists.com/jobs/engineering-intern-clear-54576?utm_source=github&utm_medium=readme&utm_campaign=internships) | New York, NY, United States | 🟡 Likely | 0d |
 | [CLEAR](https://swejoblists.com/company/clear?utm_source=github&utm_medium=readme&utm_campaign=internships) | [Conversational AI & Member Experience Intern](https://swejoblists.com/jobs/conversational-ai-member-experience-intern-clear-54574?utm_source=github&utm_medium=readme&utm_campaign=internships) | New York, New York, United States | 🟡 Likely | 0d |
 | [Lam Research](https://swejoblists.com/company/lam-research?utm_source=github&utm_medium=readme&utm_campaign=internships) | [Computational Software Engineering Intern 🎓](https://swejoblists.com/jobs/computational-software-engineering-intern-lam-research-54526?utm_source=github&utm_medium=readme&utm_campaign=internships) | Waltham | 🟡 Likely | 1d |
