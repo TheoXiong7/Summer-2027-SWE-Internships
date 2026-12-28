@@ -1,12 +1,12 @@
 # Summer 2027 Software Engineering Internships
 
-Read from employers' public job boards (Greenhouse, Workday, Lever, Ashby, SmartRecruiters and more) and refreshed every 30 minutes by [swejoblists.com](https://swejoblists.com/?type=internship&utm_source=github&utm_medium=readme&utm_campaign=internships) (free, no account). Last update: 2026-12-28 05:49 UTC.
+Read from employers' public job boards (Greenhouse, Workday, Lever, Ashby, SmartRecruiters and more) and refreshed every 30 minutes by [swejoblists.com](https://swejoblists.com/?type=internship&utm_source=github&utm_medium=readme&utm_campaign=internships) (free, no account). Last update: 2026-12-28 16:07 UTC.
 
 This list shows only the roles labelled H-1B 🟢 Yes or 🟡 Likely. Every open role, whatever its label, is in [ALL_ROLES.md](ALL_ROLES.md).
 
 Looking for new grad roles? See [TheoXiong7/2027-New-Grad-SWE-Jobs](https://github.com/TheoXiong7/2027-New-Grad-SWE-Jobs).
 
-**Showing 811 of 2,926 open roles**: the ones labelled H-1B 🟢 Yes or 🟡 Likely, from **292 companies**, **57** added in the last 7 days. The other 2,115 (🟠 Unlikely, 🔴 No or not labelled yet) are in [ALL_ROLES.md](ALL_ROLES.md). Filters, company pages and match scores: [swejoblists.com/?type=internship](https://swejoblists.com/?type=internship&utm_source=github&utm_medium=readme&utm_campaign=internships).
+**Showing 810 of 2,937 open roles**: the ones labelled H-1B 🟢 Yes or 🟡 Likely, from **291 companies**, **57** added in the last 7 days. The other 2,127 (🟠 Unlikely, 🔴 No or not labelled yet) are in [ALL_ROLES.md](ALL_ROLES.md). Filters, company pages and match scores: [swejoblists.com/?type=internship](https://swejoblists.com/?type=internship&utm_source=github&utm_medium=readme&utm_campaign=internships).
 
 **H-1B column**: 🟢 Yes / 🟡 Likely = how likely the employer sponsors an H-1B visa for the role. A model reads each posting; it is a screen, not a guarantee.
 
@@ -795,7 +795,6 @@ Looking for new grad roles? See [TheoXiong7/2027-New-Grad-SWE-Jobs](https://gith
 | [Point72](https://swejoblists.com/company/point72?utm_source=github&utm_medium=readme&utm_campaign=internships) | [Quantitative Research Intern (NLP)](https://swejoblists.com/jobs/quantitative-research-intern-nlp-point72-44210?utm_source=github&utm_medium=readme&utm_campaign=internships) | New York | 🟡 Likely | May 31 |
 | [Neuralink](https://swejoblists.com/company/neuralink?utm_source=github&utm_medium=readme&utm_campaign=internships) | [Software Engineer Intern, BCI Applications](https://swejoblists.com/jobs/software-engineer-intern-bci-applications-neuralink-43968?utm_source=github&utm_medium=readme&utm_campaign=internships) | Austin, Texas, United States; South San Francis… | 🟡 Likely | May 30 |
 | [Neuralink](https://swejoblists.com/company/neuralink?utm_source=github&utm_medium=readme&utm_campaign=internships) | [Machine Learning Engineer Intern](https://swejoblists.com/jobs/machine-learning-engineer-intern-neuralink-43967?utm_source=github&utm_medium=readme&utm_campaign=internships) | South San Francisco, California, United States | 🟡 Likely | May 30 |
-| [Haize Labs](https://swejoblists.com/company/haize-labs?utm_source=github&utm_medium=readme&utm_campaign=internships) | [Software Engineer Intern](https://swejoblists.com/jobs/software-engineer-intern-haize-labs-43421?utm_source=github&utm_medium=readme&utm_campaign=internships) | NYC | 🟢 Yes | May 15 |
 | [Neuralink](https://swejoblists.com/company/neuralink?utm_source=github&utm_medium=readme&utm_campaign=internships) | [Software Engineer Intern, Implant](https://swejoblists.com/jobs/software-engineer-intern-implant-neuralink-43969?utm_source=github&utm_medium=readme&utm_campaign=internships) | Austin, Texas, United States; South San Francis… | 🟡 Likely | May 8 |
 | [Octaura](https://swejoblists.com/company/octaura?utm_source=github&utm_medium=readme&utm_campaign=internships) | [Intern, Data Engineering](https://swejoblists.com/jobs/intern-data-engineering-octaura-50067?utm_source=github&utm_medium=readme&utm_campaign=internships) | New York | 🟡 Likely | Mar 4 |
 | [Samaya](https://swejoblists.com/company/samaya?utm_source=github&utm_medium=readme&utm_campaign=internships) | [ML Research Intern](https://swejoblists.com/jobs/ml-research-intern-samaya-44319?utm_source=github&utm_medium=readme&utm_campaign=internships) | Mountain View, California, United States | 🟢 Yes | Feb 20 |
