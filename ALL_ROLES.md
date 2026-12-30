@@ -1,12 +1,12 @@
 # Summer 2027 Software Engineering Internships: All Roles
 
-Read from employers' public job boards (Greenhouse, Workday, Lever, Ashby, SmartRecruiters and more) and refreshed every 30 minutes by [swejoblists.com](https://swejoblists.com/?type=internship&utm_source=github&utm_medium=readme&utm_campaign=internships) (free, no account). Last update: 2026-12-30 05:52 UTC.
+Read from employers' public job boards (Greenhouse, Workday, Lever, Ashby, SmartRecruiters and more) and refreshed every 30 minutes by [swejoblists.com](https://swejoblists.com/?type=internship&utm_source=github&utm_medium=readme&utm_campaign=internships) (free, no account). Last update: 2026-12-30 13:58 UTC.
 
 This file lists every open role, whatever its H-1B label. The [README](README.md) shows only the roles labelled H-1B 🟢 Yes or 🟡 Likely.
 
 Looking for new grad roles? See [TheoXiong7/2027-New-Grad-SWE-Jobs](https://github.com/TheoXiong7/2027-New-Grad-SWE-Jobs).
 
-**2,704 open roles** from **842 companies**, **211** added in the last 7 days. Filters, company pages and match scores: [swejoblists.com/?type=internship](https://swejoblists.com/?type=internship&utm_source=github&utm_medium=readme&utm_campaign=internships).
+**2,700 open roles** from **840 companies**, **213** added in the last 7 days. Filters, company pages and match scores: [swejoblists.com/?type=internship](https://swejoblists.com/?type=internship&utm_source=github&utm_medium=readme&utm_campaign=internships).
 
 **H-1B column**: 🟢 Yes / 🟡 Likely / 🟠 Unlikely / 🔴 No = how likely the employer sponsors an H-1B visa for the role; — = not labelled yet. A model reads each posting; it is a screen, not a guarantee.
 
@@ -14,6 +14,10 @@ Looking for new grad roles? See [TheoXiong7/2027-New-Grad-SWE-Jobs](https://gith
 
 | Company | Role | Location | H-1B | Posted |
 |---|---|---|:---:|---|
+| [Astera Labs](https://swejoblists.com/company/astera-labs?utm_source=github&utm_medium=readme&utm_campaign=internships) | [Physical Design AMS Engineer (Intern)](https://swejoblists.com/jobs/physical-design-ams-engineer-intern-astera-labs-54766?utm_source=github&utm_medium=readme&utm_campaign=internships) | Singapore, Singapore | 🟠 Unlikely | 0d |
+| [Astera Labs](https://swejoblists.com/company/astera-labs?utm_source=github&utm_medium=readme&utm_campaign=internships) | [Layout Engineer Intern](https://swejoblists.com/jobs/layout-engineer-intern-astera-labs-54765?utm_source=github&utm_medium=readme&utm_campaign=internships) | Singapore, Singapore | 🟠 Unlikely | 0d |
+| [Astera Labs](https://swejoblists.com/company/astera-labs?utm_source=github&utm_medium=readme&utm_campaign=internships) | [Analog/Mixed Signal Design Engineer (Intern)](https://swejoblists.com/jobs/analog-mixed-signal-design-engineer-intern-astera-labs-54764?utm_source=github&utm_medium=readme&utm_campaign=internships) | Singapore, Singapore | 🟠 Unlikely | 0d |
+| [Bosch](https://swejoblists.com/company/bosch?utm_source=github&utm_medium=readme&utm_campaign=internships) | [\[SX/EIT-MM\] Data & AI / AI Agent Engineer Intern](https://swejoblists.com/jobs/sx-eit-mm-data-ai-ai-agent-engineer-intern-bosch-54762?utm_source=github&utm_medium=readme&utm_campaign=internships) | Thành phố Hồ Chí Minh, Hồ Chí Minh, Vietnam | 🟠 Unlikely | 0d |
 | [Astera Labs](https://swejoblists.com/company/astera-labs?utm_source=github&utm_medium=readme&utm_campaign=internships) | [Physical Design AMS Engineer (Intern)](https://swejoblists.com/jobs/physical-design-ams-engineer-intern-astera-labs-54761?utm_source=github&utm_medium=readme&utm_campaign=internships) | Singapore, Singapore | 🟠 Unlikely | 0d |
 | [Astera Labs](https://swejoblists.com/company/astera-labs?utm_source=github&utm_medium=readme&utm_campaign=internships) | [Analog/Mixed Signal Design Engineer (Intern)](https://swejoblists.com/jobs/analog-mixed-signal-design-engineer-intern-astera-labs-54760?utm_source=github&utm_medium=readme&utm_campaign=internships) | Singapore, Singapore | 🟠 Unlikely | 0d |
 | [Astera Labs](https://swejoblists.com/company/astera-labs?utm_source=github&utm_medium=readme&utm_campaign=internships) | [Layout Engineer Intern](https://swejoblists.com/jobs/layout-engineer-intern-astera-labs-54759?utm_source=github&utm_medium=readme&utm_campaign=internships) | Singapore, Singapore | 🟠 Unlikely | 0d |
@@ -1010,12 +1014,8 @@ Looking for new grad roles? See [TheoXiong7/2027-New-Grad-SWE-Jobs](https://gith
 | [Nexus Engineering Group](https://swejoblists.com/company/nexus-engineering-group?utm_source=github&utm_medium=readme&utm_campaign=internships) | [Instrumentation & Controls Engineer Intern or Co-Op (Summer 2027)](https://swejoblists.com/jobs/instrumentation-controls-engineer-intern-or-co-op-summer-2027-nexus-engineering-group-52365?utm_source=github&utm_medium=readme&utm_campaign=internships) | Maumee, OH | 🟠 Unlikely | Dec 7 |
 | [Microsoft](https://swejoblists.com/company/microsoft?utm_source=github&utm_medium=readme&utm_campaign=internships) | [Software Engineer Intern - CoreAI](https://swejoblists.com/jobs/software-engineer-intern-coreai-microsoft-52362?utm_source=github&utm_medium=readme&utm_campaign=internships) | SFRedmond | 🟡 Likely | Dec 7 |
 | [Robert Bosch Venture Capital](https://swejoblists.com/company/robert-bosch-venture-capital?utm_source=github&utm_medium=readme&utm_campaign=internships) | [\[ETA\] Embedded Software Engineer Intern](https://swejoblists.com/jobs/eta-embedded-software-engineer-intern-robert-bosch-venture-capital-52358?utm_source=github&utm_medium=readme&utm_campaign=internships) | Ho Chi Minh, , Vietnam | 🟠 Unlikely | Dec 7 |
-| [Robert Bosch Venture Capital](https://swejoblists.com/company/robert-bosch-venture-capital?utm_source=github&utm_medium=readme&utm_campaign=internships) | [\[EPC1\] Embedded Software Engineer Intern](https://swejoblists.com/jobs/epc1-embedded-software-engineer-intern-robert-bosch-venture-capital-52357?utm_source=github&utm_medium=readme&utm_campaign=internships) | Ho Chi Minh, , Vietnam | 🟠 Unlikely | Dec 7 |
-| [Robert Bosch Venture Capital](https://swejoblists.com/company/robert-bosch-venture-capital?utm_source=github&utm_medium=readme&utm_campaign=internships) | [\[EPC2\] Embedded Software Engineer Intern](https://swejoblists.com/jobs/epc2-embedded-software-engineer-intern-robert-bosch-venture-capital-52356?utm_source=github&utm_medium=readme&utm_campaign=internships) | Ho Chi Minh, , Vietnam | 🟠 Unlikely | Dec 7 |
-| [Robert Bosch Venture Capital](https://swejoblists.com/company/robert-bosch-venture-capital?utm_source=github&utm_medium=readme&utm_campaign=internships) | [Internship in Project Purchasing Engineer](https://swejoblists.com/jobs/internship-in-project-purchasing-engineer-robert-bosch-venture-capital-52354?utm_source=github&utm_medium=readme&utm_campaign=internships) | Tranås, Jönköpings län, Sweden | 🟠 Unlikely | Dec 7 |
-| [Woven](https://swejoblists.com/company/woven?utm_source=github&utm_medium=readme&utm_campaign=internships) | [Software Engineer, Robot Platform Software (Internship)](https://swejoblists.com/jobs/software-engineer-robot-platform-software-internship-woven-52473?utm_source=github&utm_medium=readme&utm_campaign=internships) | Tokyo | 🟠 Unlikely | Dec 7 |
 
-Showing the first 1,000 of 2,704 roles: this file holds at most 1,000 rows (about 400 KB) so GitHub shows it in full. See all 2,704 open roles on [swejoblists.com/?type=internship](https://swejoblists.com/?type=internship&utm_source=github&utm_medium=readme&utm_campaign=internships).
+Showing the first 1,000 of 2,700 roles: this file holds at most 1,000 rows (about 400 KB) so GitHub shows it in full. See all 2,700 open roles on [swejoblists.com/?type=internship](https://swejoblists.com/?type=internship&utm_source=github&utm_medium=readme&utm_campaign=internships).
 
 ---
 

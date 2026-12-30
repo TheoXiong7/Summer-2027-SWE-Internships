@@ -1,12 +1,12 @@
 # Summer 2027 Software Engineering Internships
 
-Read from employers' public job boards (Greenhouse, Workday, Lever, Ashby, SmartRecruiters and more) and refreshed every 30 minutes by [swejoblists.com](https://swejoblists.com/?type=internship&utm_source=github&utm_medium=readme&utm_campaign=internships) (free, no account). Last update: 2026-12-30 05:52 UTC.
+Read from employers' public job boards (Greenhouse, Workday, Lever, Ashby, SmartRecruiters and more) and refreshed every 30 minutes by [swejoblists.com](https://swejoblists.com/?type=internship&utm_source=github&utm_medium=readme&utm_campaign=internships) (free, no account). Last update: 2026-12-30 13:58 UTC.
 
 This list shows only the roles labelled H-1B 🟢 Yes or 🟡 Likely. Every open role, whatever its label, is in [ALL_ROLES.md](ALL_ROLES.md).
 
 Looking for new grad roles? See [TheoXiong7/2027-New-Grad-SWE-Jobs](https://github.com/TheoXiong7/2027-New-Grad-SWE-Jobs).
 
-**Showing 907 of 2,704 open roles**: the ones labelled H-1B 🟢 Yes or 🟡 Likely, from **334 companies**, **52** added in the last 7 days. The other 1,797 (🟠 Unlikely, 🔴 No or not labelled yet) are in [ALL_ROLES.md](ALL_ROLES.md). Filters, company pages and match scores: [swejoblists.com/?type=internship](https://swejoblists.com/?type=internship&utm_source=github&utm_medium=readme&utm_campaign=internships).
+**Showing 905 of 2,700 open roles**: the ones labelled H-1B 🟢 Yes or 🟡 Likely, from **334 companies**, **52** added in the last 7 days. The other 1,795 (🟠 Unlikely, 🔴 No or not labelled yet) are in [ALL_ROLES.md](ALL_ROLES.md). Filters, company pages and match scores: [swejoblists.com/?type=internship](https://swejoblists.com/?type=internship&utm_source=github&utm_medium=readme&utm_campaign=internships).
 
 **H-1B column**: 🟢 Yes / 🟡 Likely = how likely the employer sponsors an H-1B visa for the role. A model reads each posting; it is a screen, not a guarantee.
 
@@ -379,8 +379,6 @@ Looking for new grad roles? See [TheoXiong7/2027-New-Grad-SWE-Jobs](https://gith
 | [Coco Robotics](https://swejoblists.com/company/coco-robotics?utm_source=github&utm_medium=readme&utm_campaign=internships) | [ML Engineer Internship](https://swejoblists.com/jobs/ml-engineer-internship-coco-robotics-51766?utm_source=github&utm_medium=readme&utm_campaign=internships) | LA | 🟡 Likely | Nov 30 |
 | [Blacksmith](https://swejoblists.com/company/blacksmith?utm_source=github&utm_medium=readme&utm_campaign=internships) | [Software Engineering Intern](https://swejoblists.com/jobs/software-engineering-intern-blacksmith-51761?utm_source=github&utm_medium=readme&utm_campaign=internships) | New York City | 🟡 Likely | Nov 30 |
 | [GoFundMe](https://swejoblists.com/company/gofundme?utm_source=github&utm_medium=readme&utm_campaign=internships) | [Data Science Intern, Summer 2027](https://swejoblists.com/jobs/data-science-intern-summer-2027-gofundme-51757?utm_source=github&utm_medium=readme&utm_campaign=internships) | San Francisco, CA | 🟡 Likely | Dec 1 |
-| [ASML](https://swejoblists.com/company/asml?utm_source=github&utm_medium=readme&utm_campaign=internships) | [Operational Efficiency Engineer Intern](https://swejoblists.com/jobs/operational-efficiency-engineer-intern-asml-51755?utm_source=github&utm_medium=readme&utm_campaign=internships) | San Diego | 🟡 Likely | Dec 1 |
-| [Solidigm](https://swejoblists.com/company/solidigm?utm_source=github&utm_medium=readme&utm_campaign=internships) | [AI Software Engineer Intern](https://swejoblists.com/jobs/ai-software-engineer-intern-solidigm-51648?utm_source=github&utm_medium=readme&utm_campaign=internships) | San Jose, CA, United States | 🟡 Likely | Dec 1 |
 | [Waymo](https://swejoblists.com/company/waymo?utm_source=github&utm_medium=readme&utm_campaign=internships) | [2027 Summer Intern, PhD, Research, Multimodal LLM](https://swejoblists.com/jobs/2027-summer-intern-phd-research-multimodal-llm-waymo-51625?utm_source=github&utm_medium=readme&utm_campaign=internships) | Mountain View, CA, USA | 🟡 Likely | Nov 30 |
 | [Toyota Research Institute](https://swejoblists.com/company/toyota-research-institute?utm_source=github&utm_medium=readme&utm_campaign=internships) | [Robotics Intern, Mobile Manipulation](https://swejoblists.com/jobs/robotics-intern-mobile-manipulation-toyota-research-institute-51624?utm_source=github&utm_medium=readme&utm_campaign=internships) | Los Altos, CA | 🟡 Likely | Nov 30 |
 | [Zoox](https://swejoblists.com/company/zoox?utm_source=github&utm_medium=readme&utm_campaign=internships) | [PhD Data Scientist Intern \[Summer 2027\]](https://swejoblists.com/jobs/phd-data-scientist-intern-summer-2027-zoox-51658?utm_source=github&utm_medium=readme&utm_campaign=internships) | Foster City, CA | 🟡 Likely | Nov 30 |
