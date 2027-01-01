@@ -1,12 +1,12 @@
 # Summer 2027 Software Engineering Internships: All Roles
 
-Read from employers' public job boards (Greenhouse, Workday, Lever, Ashby, SmartRecruiters and more) and refreshed every 30 minutes by [swejoblists.com](https://swejoblists.com/?type=internship&utm_source=github&utm_medium=readme&utm_campaign=internships) (free, no account). Last update: 2027-01-01 09:34 UTC.
+Read from employers' public job boards (Greenhouse, Workday, Lever, Ashby, SmartRecruiters and more) and refreshed every 30 minutes by [swejoblists.com](https://swejoblists.com/?type=internship&utm_source=github&utm_medium=readme&utm_campaign=internships) (free, no account). Last update: 2027-01-01 18:02 UTC.
 
 This file lists every open role, whatever its H-1B label. The [README](README.md) shows only the roles labelled H-1B 🟢 Yes or 🟡 Likely.
 
 Looking for new grad roles? See [TheoXiong7/2027-New-Grad-SWE-Jobs](https://github.com/TheoXiong7/2027-New-Grad-SWE-Jobs).
 
-**2,673 open roles** from **855 companies**, **230** added in the last 7 days. Filters, company pages and match scores: [swejoblists.com/?type=internship](https://swejoblists.com/?type=internship&utm_source=github&utm_medium=readme&utm_campaign=internships).
+**2,670 open roles** from **855 companies**, **216** added in the last 7 days. Filters, company pages and match scores: [swejoblists.com/?type=internship](https://swejoblists.com/?type=internship&utm_source=github&utm_medium=readme&utm_campaign=internships).
 
 **H-1B column**: 🟢 Yes / 🟡 Likely / 🟠 Unlikely / 🔴 No = how likely the employer sponsors an H-1B visa for the role; — = not labelled yet. A model reads each posting; it is a screen, not a guarantee.
 
@@ -14,6 +14,9 @@ Looking for new grad roles? See [TheoXiong7/2027-New-Grad-SWE-Jobs](https://gith
 
 | Company | Role | Location | H-1B | Posted |
 |---|---|---|:---:|---|
+| [City of New York](https://swejoblists.com/company/city-of-new-york?utm_source=github&utm_medium=readme&utm_campaign=internships) | [DESIGN ENGINEER INTERN](https://swejoblists.com/jobs/design-engineer-intern-city-of-new-york-54960?utm_source=github&utm_medium=readme&utm_campaign=internships) | Queens, NY, United States | 🟠 Unlikely | 0d |
+| [The Church of Jesus Christ of Latter-day Saints](https://swejoblists.com/company/the-church-of-jesus-christ-of-latter-day-saints?utm_source=github&utm_medium=readme&utm_campaign=internships) | [Software Engineer Technical Intern](https://swejoblists.com/jobs/software-engineer-technical-intern-the-church-of-jesus-christ-of-latter-day-saints-54958?utm_source=github&utm_medium=readme&utm_campaign=internships) | Riverton, UT | 🟠 Unlikely | 0d |
+| [Adidas](https://swejoblists.com/company/adidas?utm_source=github&utm_medium=readme&utm_campaign=internships) | [AI & Automation Engineering Intern - Software Engineering](https://swejoblists.com/jobs/ai-automation-engineering-intern-software-engineering-adidas-54957?utm_source=github&utm_medium=readme&utm_campaign=internships) | Portland, OR | 🟠 Unlikely | 0d |
 | [City of San Francisco](https://swejoblists.com/company/city-of-san-francisco?utm_source=github&utm_medium=readme&utm_campaign=internships) | [San Francisco Municipal Transportation Agency Student Intern Program, Summer 2027 – 5381 Engineering Intern (Level 2)](https://swejoblists.com/jobs/san-francisco-municipal-transportation-agency-student-intern-program-summer-city-of-san-francisco-54952?utm_source=github&utm_medium=readme&utm_campaign=internships) | San Francisco, CA, United States | 🟠 Unlikely | 1d |
 | [Mayo Clinic](https://swejoblists.com/company/mayo-clinic?utm_source=github&utm_medium=readme&utm_campaign=internships) | [Intern- Computational Pathology and AI](https://swejoblists.com/jobs/intern-computational-pathology-and-ai-mayo-clinic-54949?utm_source=github&utm_medium=readme&utm_campaign=internships) | Rochester, MN, United States | 🔴 No | 1d |
 | [Synopsys](https://swejoblists.com/company/synopsys?utm_source=github&utm_medium=readme&utm_campaign=internships) | [Technical-​Engineering Intern 🎓](https://swejoblists.com/jobs/technical-engineering-intern-synopsys-54948?utm_source=github&utm_medium=readme&utm_campaign=internships) | Sunnyvale, CA | 🟡 Likely | 1d |
@@ -1011,11 +1014,8 @@ Looking for new grad roles? See [TheoXiong7/2027-New-Grad-SWE-Jobs](https://gith
 | [Version 1](https://swejoblists.com/company/version-1?utm_source=github&utm_medium=readme&utm_campaign=internships) | [AI IP Architect](https://swejoblists.com/jobs/ai-ip-architect-version-1-52496?utm_source=github&utm_medium=readme&utm_campaign=internships) | Dublin, County Dublin, Ireland | 🟠 Unlikely | Dec 8 |
 | [Wavestone](https://swejoblists.com/company/wavestone?utm_source=github&utm_medium=readme&utm_campaign=internships) | [Consultant.e.s - Stage de fin d'études - Nantes – CIO/CYB – Comment structurer une gouvernance IA responsable et inclusive ? AI Act, biais, accessibilité, adaptation culturelle](https://swejoblists.com/jobs/consultant-e-s-stage-de-fin-d-etudes-nantes-cio-cyb-comment-structurer-une-wavestone-52494?utm_source=github&utm_medium=readme&utm_campaign=internships) | Nantes, Pays de la Loire, France | 🟠 Unlikely | Dec 8 |
 | [Thorlabs](https://swejoblists.com/company/thorlabs?utm_source=github&utm_medium=readme&utm_campaign=internships) | [Graduate Software Engineering Scholarship Programme Intern](https://swejoblists.com/jobs/graduate-software-engineering-scholarship-programme-intern-thorlabs-52491?utm_source=github&utm_medium=readme&utm_campaign=internships) | Ely, UK | 🟠 Unlikely | Dec 8 |
-| [Robert Bosch Venture Capital](https://swejoblists.com/company/robert-bosch-venture-capital?utm_source=github&utm_medium=readme&utm_campaign=internships) | [Internship 2027, Engineering Mechanics and Hydraulic (VM/EMH1-TH)\_Q1 to Q4](https://swejoblists.com/jobs/internship-2027-engineering-mechanics-and-hydraulic-vm-emh1-th-q1-to-q4-robert-bosch-venture-capital-52488?utm_source=github&utm_medium=readme&utm_campaign=internships) | Amata City Rayong Industrial Estate, RAYONG, Th… | 🟠 Unlikely | Dec 8 |
-| [Robert Bosch Venture Capital](https://swejoblists.com/company/robert-bosch-venture-capital?utm_source=github&utm_medium=readme&utm_campaign=internships) | [Internship for Mobility Solutions, Purchasing - Technology & AI (M/BDO4-PU) - (6 months)](https://swejoblists.com/jobs/internship-for-mobility-solutions-purchasing-technology-ai-m-bdo4-pu-6-months-robert-bosch-venture-capital-52487?utm_source=github&utm_medium=readme&utm_campaign=internships) | Hong Kong, Hong Kong, China | 🟠 Unlikely | Dec 8 |
-| [Renesas Electronics](https://swejoblists.com/company/renesas-electronics?utm_source=github&utm_medium=readme&utm_campaign=internships) | [Intern, Product Engineering](https://swejoblists.com/jobs/intern-product-engineering-renesas-electronics-52484?utm_source=github&utm_medium=readme&utm_campaign=internships) | Lviv, , Ukraine | 🟠 Unlikely | Dec 8 |
 
-Showing the first 1,000 of 2,673 roles: this file holds at most 1,000 rows (about 400 KB) so GitHub shows it in full. See all 2,673 open roles on [swejoblists.com/?type=internship](https://swejoblists.com/?type=internship&utm_source=github&utm_medium=readme&utm_campaign=internships).
+Showing the first 1,000 of 2,670 roles: this file holds at most 1,000 rows (about 400 KB) so GitHub shows it in full. See all 2,670 open roles on [swejoblists.com/?type=internship](https://swejoblists.com/?type=internship&utm_source=github&utm_medium=readme&utm_campaign=internships).
 
 ---
 
