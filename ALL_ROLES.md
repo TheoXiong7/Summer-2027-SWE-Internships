@@ -1,12 +1,12 @@
 # Summer 2027 Software Engineering Internships: All Roles
 
-Read from employers' public job boards (Greenhouse, Workday, Lever, Ashby, SmartRecruiters and more) and refreshed every 30 minutes by [swejoblists.com](https://swejoblists.com/?type=internship&utm_source=github&utm_medium=readme&utm_campaign=internships) (free, no account). Last update: 2027-01-02 05:44 UTC.
+Read from employers' public job boards (Greenhouse, Workday, Lever, Ashby, SmartRecruiters and more) and refreshed every 30 minutes by [swejoblists.com](https://swejoblists.com/?type=internship&utm_source=github&utm_medium=readme&utm_campaign=internships) (free, no account). Last update: 2027-01-02 13:24 UTC.
 
 This file lists every open role, whatever its H-1B label. The [README](README.md) shows only the roles labelled H-1B 🟢 Yes or 🟡 Likely.
 
 Looking for new grad roles? See [TheoXiong7/2027-New-Grad-SWE-Jobs](https://github.com/TheoXiong7/2027-New-Grad-SWE-Jobs).
 
-**2,659 open roles** from **852 companies**, **222** added in the last 7 days. Filters, company pages and match scores: [swejoblists.com/?type=internship](https://swejoblists.com/?type=internship&utm_source=github&utm_medium=readme&utm_campaign=internships).
+**2,644 open roles** from **848 companies**, **194** added in the last 7 days. Filters, company pages and match scores: [swejoblists.com/?type=internship](https://swejoblists.com/?type=internship&utm_source=github&utm_medium=readme&utm_campaign=internships).
 
 **H-1B column**: 🟢 Yes / 🟡 Likely / 🟠 Unlikely / 🔴 No = how likely the employer sponsors an H-1B visa for the role; — = not labelled yet. A model reads each posting; it is a screen, not a guarantee.
 
@@ -14,6 +14,7 @@ Looking for new grad roles? See [TheoXiong7/2027-New-Grad-SWE-Jobs](https://gith
 
 | Company | Role | Location | H-1B | Posted |
 |---|---|---|:---:|---|
+| [WoodmenLife](https://swejoblists.com/company/woodmenlife?utm_source=github&utm_medium=readme&utm_campaign=internships) | [Software Engineer Intern](https://swejoblists.com/jobs/software-engineer-intern-woodmenlife-55034?utm_source=github&utm_medium=readme&utm_campaign=internships) | Omaha, NE | 🟠 Unlikely | 0d |
 | [CLO Virtual Fashion](https://swejoblists.com/company/clo-virtual-fashion?utm_source=github&utm_medium=readme&utm_campaign=internships) | [R&D Intern 🎓](https://swejoblists.com/jobs/r-d-intern-clo-virtual-fashion-55032?utm_source=github&utm_medium=readme&utm_campaign=internships) | United States | 🟠 Unlikely | 0d |
 | [SetPoint Medical](https://swejoblists.com/company/setpoint-medical?utm_source=github&utm_medium=readme&utm_campaign=internships) | [Quality - Software Validation Internship/Co-Op](https://swejoblists.com/jobs/quality-software-validation-internship-co-op-setpoint-medical-54965?utm_source=github&utm_medium=readme&utm_campaign=internships) | Valencia, CA | 🟠 Unlikely | 1d |
 | [City of New York](https://swejoblists.com/company/city-of-new-york?utm_source=github&utm_medium=readme&utm_campaign=internships) | [DESIGN ENGINEER INTERN](https://swejoblists.com/jobs/design-engineer-intern-city-of-new-york-54960?utm_source=github&utm_medium=readme&utm_campaign=internships) | Queens, NY, United States | 🟠 Unlikely | 1d |
@@ -22,7 +23,6 @@ Looking for new grad roles? See [TheoXiong7/2027-New-Grad-SWE-Jobs](https://gith
 | [City of San Francisco](https://swejoblists.com/company/city-of-san-francisco?utm_source=github&utm_medium=readme&utm_campaign=internships) | [San Francisco Municipal Transportation Agency Student Intern Program, Summer 2027 – 5381 Engineering Intern (Level 2)](https://swejoblists.com/jobs/san-francisco-municipal-transportation-agency-student-intern-program-summer-city-of-san-francisco-54952?utm_source=github&utm_medium=readme&utm_campaign=internships) | San Francisco, CA, United States | 🟠 Unlikely | 2d |
 | [Mayo Clinic](https://swejoblists.com/company/mayo-clinic?utm_source=github&utm_medium=readme&utm_campaign=internships) | [Intern- Computational Pathology and AI](https://swejoblists.com/jobs/intern-computational-pathology-and-ai-mayo-clinic-54949?utm_source=github&utm_medium=readme&utm_campaign=internships) | Rochester, MN, United States | 🔴 No | 2d |
 | [Synopsys](https://swejoblists.com/company/synopsys?utm_source=github&utm_medium=readme&utm_campaign=internships) | [Technical-​Engineering Intern 🎓](https://swejoblists.com/jobs/technical-engineering-intern-synopsys-54948?utm_source=github&utm_medium=readme&utm_campaign=internships) | Sunnyvale, CA | 🟡 Likely | 2d |
-| [Zingage](https://swejoblists.com/company/zingage?utm_source=github&utm_medium=readme&utm_campaign=internships) | [🏴‍☠️ Software Engineer - Intern or Co-Op](https://swejoblists.com/jobs/software-engineer-intern-or-co-op-zingage-54859?utm_source=github&utm_medium=readme&utm_campaign=internships) | New York City, NY | 🟡 Likely | 2d |
 | [Woven by Toyota](https://swejoblists.com/company/woven-by-toyota?utm_source=github&utm_medium=readme&utm_campaign=internships) | [Software Engineer - Full Stack - Internship](https://swejoblists.com/jobs/software-engineer-full-stack-internship-woven-by-toyota-54858?utm_source=github&utm_medium=readme&utm_campaign=internships) | Ann Arbor, MI | 🟡 Likely | 2d |
 | [Nuro](https://swejoblists.com/company/nuro?utm_source=github&utm_medium=readme&utm_campaign=internships) | [2027 Summer Intern - Embedded Software Engineer](https://swejoblists.com/jobs/2027-summer-intern-embedded-software-engineer-nuro-54857?utm_source=github&utm_medium=readme&utm_campaign=internships) | Mountain View, CA | 🟡 Likely | 2d |
 | [Avary.ai](https://swejoblists.com/company/avary-ai?utm_source=github&utm_medium=readme&utm_campaign=internships) | [Full-Stack Software Engineer Intern](https://swejoblists.com/jobs/full-stack-software-engineer-intern-avary-ai-54856?utm_source=github&utm_medium=readme&utm_campaign=internships) | USA | 🟡 Likely | 2d |
@@ -1015,7 +1015,7 @@ Looking for new grad roles? See [TheoXiong7/2027-New-Grad-SWE-Jobs](https://gith
 | [Harvard University](https://swejoblists.com/company/harvard-university?utm_source=github&utm_medium=readme&utm_campaign=internships) | [Predoctoral Research Associate (Summer 2027), Division of Research and Faculty Development](https://swejoblists.com/jobs/predoctoral-research-associate-summer-2027-division-of-research-and-faculty-harvard-university-52534?utm_source=github&utm_medium=readme&utm_campaign=internships) | Boston, MA, United States | 🔴 No | Dec 8 |
 | [Kroll Bond Rating Agency](https://swejoblists.com/company/kroll-bond-rating-agency?utm_source=github&utm_medium=readme&utm_campaign=internships) | [2027 Summer Intern - Quantitative Modeling (NY)](https://swejoblists.com/jobs/2027-summer-intern-quantitative-modeling-ny-kroll-bond-rating-agency-52529?utm_source=github&utm_medium=readme&utm_campaign=internships) | New York, New York | 🔴 No | Dec 8 |
 
-Showing the first 1,000 of 2,659 roles: this file holds at most 1,000 rows (about 400 KB) so GitHub shows it in full. See all 2,659 open roles on [swejoblists.com/?type=internship](https://swejoblists.com/?type=internship&utm_source=github&utm_medium=readme&utm_campaign=internships).
+Showing the first 1,000 of 2,644 roles: this file holds at most 1,000 rows (about 400 KB) so GitHub shows it in full. See all 2,644 open roles on [swejoblists.com/?type=internship](https://swejoblists.com/?type=internship&utm_source=github&utm_medium=readme&utm_campaign=internships).
 
 ---
 
